@@ -1,111 +1,102 @@
-const PINNED_REPOS = [
-  "Akdogan-SCADA",
-  "TMMT-Assembly-Monitor",
-  "UniMan",
-  "Statix",
-];
-
-const PROJECT_META = {
-  "Akdogan-SCADA": {
-    title: "Akdogan SCADA",
-    description:
-      "Web tabanlı endüstriyel izleme ve otomasyon paneli. Canlı sensör verisi, alarmlar ve saha görünümü — C# + HTML/JS.",
-    descriptionEn:
-      "Web-based industrial monitoring and automation panel. Live sensor data, alarms, and plant view — C# + HTML/JS.",
-    live: "https://keremscada.somee.com",
-    tags: ["C#", "JavaScript", "SCADA", "PWA"],
-    theme: "scada",
-    image: "assets/projects/scada.jpg",
-  },
-  "TMMT-Assembly-Monitor": {
-    title: "TMMT Assembly",
-    description:
-      "Toyota üretim sisteminden ilham alan montaj hattı dijital ikizi. Canlı OEE/SPC, Andon, Jidoka ve Kaizen biletleri.",
-    descriptionEn:
-      "A digital twin of an assembly line inspired by the Toyota Production System. Live OEE/SPC, Andon, Jidoka, and Kaizen tickets.",
-    live: "",
-    tags: ["Python", "FastAPI", "React", "WebSocket"],
-    theme: "tmmt",
-    image: "assets/projects/tmmt.jpg",
-  },
-  UniMan: {
-    title: "UniMan",
-    description:
-      "Üniversite öğrencileri için hedef not, devamsızlık ve dönem ortalaması. Sade arayüz, hızlı hesap.",
-    descriptionEn:
-      "Target grades, attendance, and GPA for university students. Simple UI, fast calculations.",
-    live: "https://keremakdogan81.github.io/UniMan/www",
-    tags: ["JavaScript", "GPA", "Student App"],
-    theme: "uniman",
-    image: "assets/projects/uniman.jpg",
-  },
-  Statix: {
-    title: "Statix",
-    description:
-      "Ham satış tablolarını görsel analitiğe ve perakende içgörülerine çeviren yapay zekâ destekli mağaza asistanı.",
-    descriptionEn:
-      "An AI-assisted store tool that turns raw sales tables into visual analytics and retail insight.",
-    live: "",
-    tags: ["PHP", "MySQL", "AI", "Analytics"],
-    theme: "statix",
-    image: "assets/projects/statix.jpg",
-  },
-};
+const SITE_URL = "http://akdogankerem.somee.com";
+const LINKEDIN_URL = "https://www.linkedin.com/in/keremakdo%C4%9Fan/";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/akdogankerem81@gmail.com";
 
 const I18N = {
   tr: {
-    introLine: "Tıkla veya bekle",
-    contactBtn: "İLETİŞİME GEÇ",
+    introMotto1: "HIZLI",
+    introMotto2: "TEMIZ",
+    introMotto3: "GUVENILIR",
+    contactBtn: "ILETISIME GEC",
     navAbout: "Hakkımda",
     navProjects: "Projeler",
+    navCase: "Case",
     navHome: "Ana sayfa",
     navPath: "Yol",
     navContact: "İletişim",
     openPalette: "Komut paletini aç",
-    openBadge: "Müsaitim — DM veya Mail Gönder",
+    openBadge: "Staj / freelance",
     landingBio:
-      "Sakarya Uygulamalı Bilimler'de <strong>Bilgisayar Programcılığı</strong> öğrencisiyim, şu an müsaitim.",
-    landingFocus: "Arayüzler ve kullanıcı deneyimleri üzerine odaklı, Düzce / Türkiye'den çalışıyorum.",
-    manifesto: "HIZLI,<br>TEMİZ,<br>GÜVENİLİR.",
-    about1: "Kerem Akdoğan. <strong>Düzce</strong>’de yaşıyorum, Sakarya Uygulamalı Bilimler’de Bilgisayar Programcılığı okuyorum.",
+      "<strong>Web arayüzleri ve saha panelleri</strong> yazıyorum.",
+    landingFocus: "Bilgisayar Programcılığı öğrencisi, Düzce / Türkiye. Staj ve freelance için açığım.",
+    aboutKicker: "HAKKIMDA",
+    manifesto: "Yazılım, sanat ve<br>mühendisliğin birleşimidir.",
+    manifestoCite: "Bill Gates",
+    about1:
+      "Adım Kerem Akdoğan — <strong>Sakarya Uygulamalı Bilimler Üniversitesi</strong>'nde Bilgisayar Programcılığı okuyorum ve önümüzdeki dönem eğitimime Polonya'da Erasmus yaparak devam edeceğim.",
     about2:
-      "Yazılıma <strong>C++</strong> ile başladım. Önce mantık ve algoritma, sonra HTML, CSS ve JavaScript ile ekran. Şu an okulun yanında kendi işlerimi yazıyorum: bir SCADA paneli, bir öğrenci uygulaması, bir montaj hattı izleme aracı, bir mağaza analitiği. Hepsi gerçek bir işe yaraması için çıktı, vitrin için değil.",
+      "Küçük yaştan beri bilgisayara ilgim var; sadece merak etmekle kalmadım, yıllardır aktif kullanıyorum. Yazılıma <strong>C++</strong> ile girdim, temeli oturttuktan sonra front-end öğrenerek devam ettim; bu süre boyunca okulda ve kendi başıma farklı alanlarda projeler geliştirdim.",
     about3:
-      "Kodun okunabilir olmasına dikkat ederim. Çalışsın, sade kalsın, karşındaki kişi kaybolmasın yeter. Slogan üretmekten çok bir şeyi bitirmeyi tercih ederim.",
+      "Şu an belirli bir sektör hedefim yok — web, saha yazılımı ya da başka bir alan fark etmez; hangi alanda çalışmaya başlarsam başlayayım, o işin içinde en iyisi olmaya çalışacağım.",
     about4:
-      "Boş zamanımda anime izlerim, rekabetçi oyunlar oynarım, müzik açarım. Şu sıralar React ve Tailwind öğreniyorum. Staj ya da freelance bir iş çıkarsa yazman yeterli.",
+      "Staj ve freelance için açığım. Web arayüzü, saha paneli veya küçük ölçekli bir yazılım ihtiyacı olan ekiplerle çalışabilirim; okulun yanında gerçek projede deneyim kazanmak istiyorum.",
+    skillFocus: "Odak",
     skillLang: "Diller & Backend",
     skillTools: "Araçlar",
     skillNext: "Sıradaki",
-    nowAria: "Şu an",
-    nowKicker: "ŞU AN",
-    nowText:
-      "TMMT Assembly üzerinde çalışıyorum. Paralelinde React ve Tailwind öğreniyorum. Staj / freelance için açığım.",
     pathTitle: "YOL",
-    pathSub: "Nereden geldim, nereye gidiyorum — kopya bir CV değil, gerçek rota.",
+    pathSub: "C++. Ekran. Saha.",
     path1t: "C++ ile giriş",
-    path1: "Algoritma, bellek, temiz kod. Yazılımı görselden önce mantık olarak öğrendim.",
-    path2: "HTML, CSS, JS ile arayüz. Performans ve okunabilirlik aynı anda.",
+    path1: "Algoritma ve temiz kod.",
+    path2t: "Front-End",
+    path2: "HTML, CSS, JS.",
     path3t: "Saha sistemleri",
-    path3: "SCADA, dijital ikiz, analitik paneller. Gerçek problem, gerçek kullanıcı.",
-    path4t: "Hedef: mobil",
-    path4: "React, React Native. Büyük ölçekli ürünler. Hâlâ yoldayım.",
-    statsAria: "Özet",
-    statPinned: "Pinli proje",
-    statAlgo: "Algoritma temeli",
-    statWeb: "Arayüz + panel",
-    statOpenLabel: "AÇIK",
-    statOpen: "Staj / freelance",
+    path3: "SCADA, dijital ikiz, canlı panel.",
+    path4t: "Sıradaki",
+    path4: "React, React Native.",
+    caseKicker: "CASE STUDIES",
+    caseTitle: "AKDOGAN SCADA",
+    caseSub: "Küçük hatlar için web SCADA.",
+    caseIntro:
+      "Pahalı lisanslı HMI yerine web paneli. Canlı KPI, trend, alarm.",
+    caseTabScada: "SCADA",
+    caseTabTmmt: "TMMT",
+    caseTabUniman: "UNIMAN",
+    caseTmmtTitle: "TMMT ASSEMBLY",
+    caseTmmtSub: "Montaj hattı dijital ikizi — OEE, SPC, Andon ve Kaizen tek ekranda.",
+    caseTmmtIntro:
+      "Altı istasyonlu montaj hattı paneli. OEE, SPC, Andon, Kaizen.",
+    caseT1t: "Problem",
+    caseT1: "OEE, SPC ve Andon ayrı yerlerde; hat durunca resim geç oluşuyordu.",
+    caseT2t: "Çözüm",
+    caseT2: "Altı istasyonlu dijital ikiz: WebSocket ile canlı kartlar, SPC grafiği, Kaizen biletleri.",
+    caseT3t: "Sonuç",
+    caseT3: "Altı istasyon (Pres → PHEV) tek operatör ekranında. Canlı demo yok; kaynak GitHub'da.",
+    case1t: "Problem",
+    case1: "Operatör sıcaklık ve basıncı farklı ekranlardan takip ediyordu. Excel ve eski HMI yavaş; alarm geç geliyordu.",
+    case2t: "Çözüm",
+    case2: "Web tabanlı panel: canlı KPI kartları, trend grafiği, alarm listesi. C# + JavaScript, Somee üzerinde.",
+    case3t: "Sonuç",
+    case3: "Canlı: keremscada.somee.com — Hat-1 fırın KPI, trend ve alarm tek ekranda. PWA (tablet) sırada.",
+    caseU1t: "Problem",
+    caseU1: "Finalden kaç almalıyım her dönem Excel'de sıfırdan. Formül kayıyor, ağırlık unutuluyor.",
+    caseU2t: "Çözüm",
+    caseU2: "Tek sayfa: vize/final hedefi, GPA, devamsızlık, ders programı. Vanilla JS, tarayıcıda kalsın.",
+    caseU3t: "Sonuç",
+    caseU3: "GitHub Pages'te canlı. Sınıf arkadaşlarından geri bildirim; vize/final en çok kullanılan kısım.",
+    caseUnimanTitle: "UNIMAN",
+    caseUnimanSub: "Öğrenci notu, GPA ve ders programı — Excel yerine tek sayfa.",
+    caseUnimanIntro:
+      "Final hedefi, devamsızlık ve dönem ortalaması.",
+    caseDetail: "Detay sayfası →",
     transition: "Geliştiriyorum.",
+    transitionSub: "Web arayüzü, saha paneli ve küçük araçlar.",
+    transitionProjects: "SCADA · TMMT · UniMan",
+    projectsKicker: "SECILMIS ISLER",
     projectsTitle: "PROJELERIM",
-    projectsSub: "Gerçek dünya problemlerine çözüm üreten pinli işler — her kart GitHub'daki seçilmiş bir proje.",
+    projectsSub: "Gerçek işler. Pinli GitHub projeleri.",
     projectsLoading: "Projeler yükleniyor...",
     projectFallback: "GitHub'da pinli proje.",
+    projectDetail: "Detay",
     screenshot: "ekran görüntüsü",
     githubLabel: "GitHub",
     liveLabel: "Canlı site",
+    contactKicker: "BIRLIKTE URETELIM",
     contactTitle: "BIRLIKTE CALISALIM.",
-    contactSub: "Yeni bir proje fikrin mi var? Formu doldur veya doğrudan mail at.",
+    contactSub: "Staj, freelance veya küçük bir panel.",
+    workLabel: "Açığım",
+    workOpen: "Staj ve freelance. Arayüz, saha paneli, küçük araç.",
+    formSuccess: "Mesajın iletildi.",
     emailLabel: "E-posta",
     copy: "Kopyala",
     copied: "Kopyalandı",
@@ -115,6 +106,8 @@ const I18N = {
     formEmail: "E-posta",
     formMessage: "Mesajınız",
     formSend: "Gönder →",
+    formSending: "Gönderiliyor...",
+    formError: "Gönderilemedi. Doğrudan mail atabilirsin.",
     formOpening: "E-posta uygulamanız açılıyor...",
     mailSubject: "Portfolyo İletişim",
     mailFrom: "Gönderen",
@@ -127,62 +120,105 @@ const I18N = {
     paletteHint: "↑↓ seç · Enter aç · Esc kapat",
     paletteGithub: "GitHub profil",
     paletteMail: "Mail gönder",
+    paletteLinkedin: "LinkedIn profil",
+    menuOpen: "Menüyü aç",
+    menuClose: "Menüyü kapat",
     langAria: "Switch to English",
     pageTitle: "Kerem Akdoğan — Portfolyo",
   },
   en: {
-    introLine: "Click or wait",
+    introMotto1: "FAST",
+    introMotto2: "CLEAN",
+    introMotto3: "RELIABLE",
     contactBtn: "GET IN TOUCH",
     navAbout: "About",
     navProjects: "Projects",
+    navCase: "Case",
     navHome: "Home",
     navPath: "Path",
     navContact: "Contact",
     openPalette: "Open command palette",
-    openBadge: "Available — DM or email me",
+    openBadge: "Internship / freelance",
     landingBio:
-      "Computer Programming student at <strong>Sakarya University of Applied Sciences</strong>. Open for work.",
-    landingFocus: "Focused on interfaces and user experience. Working from Düzce / Türkiye.",
-    manifesto: "FAST,<br>CLEAN,<br>RELIABLE.",
+      "I build <strong>web interfaces and field panels</strong>.",
+    landingFocus: "Computer Programming student in Düzce / Türkiye. Open for internships and freelance.",
+    aboutKicker: "ABOUT",
+    manifesto: "Software is a great combination<br>between artistry and engineering.",
+    manifestoCite: "Bill Gates",
     about1:
-      "Kerem Akdoğan. I live in <strong>Düzce</strong> and study Computer Programming at Sakarya University of Applied Sciences.",
+      "My name is Kerem Akdoğan — I study Computer Programming at <strong>Sakarya University of Applied Sciences</strong>, and next term I will continue my studies in Poland on Erasmus.",
     about2:
-      "I started with <strong>C++</strong>. Logic and algorithms first, then HTML, CSS, and JavaScript on screen. Alongside school I build my own work: a SCADA panel, a student app, an assembly-line monitor, a store analytics tool. They exist to be useful, not to look like a showcase.",
+      "I have been interested in computers since I was young; I did not just watch from the sidelines, I have used them actively for years. I got into software through <strong>C++</strong>, built a solid base, then moved on through front-end, and along the way I developed projects in different areas — both at school and on my own.",
     about3:
-      "I care about readable code. It should run, stay simple, and not lose the person using it. I would rather finish something than write a slogan.",
+      "I do not have a single sector locked in as a goal — web, field software, or something else; wherever I start working, I will try to be as good as I can in that field.",
     about4:
-      "In my free time I watch anime, play competitive games, and put on music. Right now I am learning React and Tailwind. If an internship or freelance gig comes up, just write.",
+      "I am open to internships and freelance work. I can join teams that need a web interface, a field panel, or a small piece of software; I want to gain experience on real projects alongside my studies.",
+    skillFocus: "Focus",
     skillLang: "Languages & Backend",
     skillTools: "Tools",
     skillNext: "Next",
-    nowAria: "Right now",
-    nowKicker: "NOW",
-    nowText: "Working on TMMT Assembly. Learning React and Tailwind in parallel. Open for internships and freelance.",
     pathTitle: "PATH",
-    pathSub: "Where I came from, where I am going — not a copied CV.",
+    pathSub: "C++. Screen. Field.",
     path1t: "Started with C++",
-    path1: "Algorithms, memory, clean code. I learned software as logic before I learned it as UI.",
-    path2: "Interfaces with HTML, CSS, and JS. Performance and readability at the same time.",
+    path1: "Algorithms and clean code.",
+    path2t: "Front-End",
+    path2: "HTML, CSS, JS.",
     path3t: "Field systems",
-    path3: "SCADA, digital twins, analytics panels. Real problems, real users.",
-    path4t: "Next: mobile",
-    path4: "React, React Native. Larger products. Still on the road.",
-    statsAria: "Summary",
-    statPinned: "Pinned projects",
-    statAlgo: "Algorithm foundation",
-    statWeb: "UI + panels",
-    statOpenLabel: "OPEN",
-    statOpen: "Internship / freelance",
+    path3: "SCADA, digital twins, live panels.",
+    path4t: "Next",
+    path4: "React, React Native.",
+    caseKicker: "CASE STUDIES",
+    caseTitle: "AKDOGAN SCADA",
+    caseSub: "Web SCADA for small lines.",
+    caseIntro:
+      "A web panel instead of a licensed HMI. Live KPI, trend, alarms.",
+    caseTabScada: "SCADA",
+    caseTabTmmt: "TMMT",
+    caseTabUniman: "UNIMAN",
+    caseTmmtTitle: "TMMT ASSEMBLY",
+    caseTmmtSub: "Assembly line digital twin — OEE, SPC, Andon, and Kaizen on one screen.",
+    caseTmmtIntro:
+      "Six-station assembly panel. OEE, SPC, Andon, Kaizen.",
+    caseT1t: "Problem",
+    caseT1: "OEE, SPC, and Andon lived in different places; when the line stopped, the picture arrived late.",
+    caseT2t: "Solution",
+    caseT2: "Six-station digital twin: live cards over WebSocket, SPC chart, Kaizen tickets.",
+    caseT3t: "Result",
+    caseT3: "Six stations (Press → PHEV) on one operator screen. No live demo; source on GitHub.",
+    case1t: "Problem",
+    case1: "The operator tracked temperature and pressure on different screens. Excel and the old HMI were slow; alarms arrived late.",
+    case2t: "Solution",
+    case2: "A web panel: live KPI cards, trend chart, alarm list. C# + JavaScript, hosted on Somee.",
+    case3t: "Result",
+    case3: "Live: keremscada.somee.com — Line-1 furnace KPI, trend, and alarms on one screen. PWA (tablet) is next.",
+    caseU1t: "Problem",
+    caseU1: "What do I need on the final? Rebuilt in Excel every term. Formulas drift, weights get forgotten.",
+    caseU2t: "Solution",
+    caseU2: "One page: midterm/final target, GPA, attendance, class schedule. Vanilla JS, stays in the browser.",
+    caseU3t: "Result",
+    caseU3: "Live on GitHub Pages. Feedback from classmates; midterm/final is the most used part.",
+    caseUnimanTitle: "UNIMAN",
+    caseUnimanSub: "Grades, GPA, and schedule — one page instead of Excel.",
+    caseUnimanIntro:
+      "Final targets, attendance, and GPA.",
+    caseDetail: "Detail page →",
     transition: "Building.",
+    transitionSub: "Web interfaces, field panels, and small tools.",
+    transitionProjects: "SCADA · TMMT · UniMan",
+    projectsKicker: "SELECTED WORK",
     projectsTitle: "PROJECTS",
-    projectsSub: "Pinned work that solves real problems — each card is a selected GitHub repo.",
+    projectsSub: "Selected GitHub work.",
     projectsLoading: "Loading projects...",
     projectFallback: "Pinned GitHub project.",
+    projectDetail: "Details",
     screenshot: "screenshot",
     githubLabel: "GitHub",
     liveLabel: "Live site",
+    contactKicker: "LET'S BUILD",
     contactTitle: "LET'S WORK TOGETHER.",
-    contactSub: "Got a project idea? Fill the form or email me directly.",
+    contactSub: "Internship, freelance, or a small panel.",
+    workLabel: "Open for",
+    workOpen: "Internships and freelance. UI, field panels, small tools.",
     emailLabel: "Email",
     copy: "Copy",
     copied: "Copied",
@@ -192,6 +228,9 @@ const I18N = {
     formEmail: "Email",
     formMessage: "Message",
     formSend: "Send →",
+    formSending: "Sending...",
+    formSuccess: "Message sent.",
+    formError: "Could not send. You can email me directly.",
     formOpening: "Opening your email app...",
     mailSubject: "Portfolio contact",
     mailFrom: "From",
@@ -204,6 +243,9 @@ const I18N = {
     paletteHint: "↑↓ select · Enter open · Esc close",
     paletteGithub: "GitHub profile",
     paletteMail: "Send email",
+    paletteLinkedin: "LinkedIn profile",
+    menuOpen: "Open menu",
+    menuClose: "Close menu",
     langAria: "Türkçeye geç",
     pageTitle: "Kerem Akdoğan — Portfolio",
   },
@@ -211,6 +253,63 @@ const I18N = {
 
 let currentLang = localStorage.getItem("akdogan-lang") === "en" ? "en" : "tr";
 let cachedProjects = null;
+let activeCase = "scada";
+
+const CASE_HEADERS = {
+  scada: {
+    title: () => t("caseTitle"),
+    sub: () => t("caseSub"),
+    intro: () => t("caseIntro"),
+  },
+  tmmt: {
+    title: () => t("caseTmmtTitle"),
+    sub: () => t("caseTmmtSub"),
+    intro: () => t("caseTmmtIntro"),
+  },
+  uniman: {
+    title: () => t("caseUnimanTitle"),
+    sub: () => t("caseUnimanSub"),
+    intro: () => t("caseUnimanIntro"),
+  },
+};
+
+function updateCaseHeader(id = activeCase) {
+  const meta = CASE_HEADERS[id];
+  if (!meta) return;
+  const heading = document.getElementById("case-heading");
+  const sub = document.getElementById("case-sub");
+  const intro = document.getElementById("case-intro");
+  if (heading) heading.textContent = meta.title();
+  if (sub) sub.textContent = meta.sub();
+  if (intro) intro.textContent = meta.intro();
+}
+
+function renderProjectSkeletonCard() {
+  return `
+    <article class="project-card project-skeleton" aria-hidden="true">
+      <div class="project-body">
+        <div class="skeleton-block skeleton-title"></div>
+        <div class="skeleton-block skeleton-line"></div>
+        <div class="skeleton-block skeleton-line short"></div>
+        <div class="skeleton-block skeleton-line shorter"></div>
+        <div class="skeleton-tags">
+          <span class="skeleton-block skeleton-tag"></span>
+          <span class="skeleton-block skeleton-tag"></span>
+          <span class="skeleton-block skeleton-tag"></span>
+        </div>
+      </div>
+      <div class="project-visual">
+        <div class="skeleton-block skeleton-screen"></div>
+      </div>
+    </article>
+  `;
+}
+
+function showProjectSkeletons() {
+  const grid = document.getElementById("projects-grid");
+  if (!grid) return;
+  grid.innerHTML = Array(3).fill(renderProjectSkeletonCard()).join("");
+}
 let refreshPalette = () => {};
 
 function t(key) {
@@ -218,9 +317,11 @@ function t(key) {
 }
 
 function projectDescription(repo) {
-  const meta = PROJECT_META[repo.name];
-  if (!meta) return t("projectFallback");
-  return currentLang === "en" ? meta.descriptionEn || meta.description : meta.description;
+  return (
+    getProjectField(repo.name, "overview", currentLang) ||
+    getProjectField(repo.name, "description", currentLang) ||
+    t("projectFallback")
+  );
 }
 
 const FALLBACK_PROJECTS = PINNED_REPOS.map((name) => ({
@@ -301,20 +402,24 @@ function renderProjectCard(repo, index) {
     ? `<a href="${liveUrl}" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="${t("liveLabel")}">${linkIcon}</a>`
     : "";
 
+  const detailUrl = projectPageUrl(repo.name);
+
   return `
     <article class="project-card reveal" style="transition-delay: ${index * 0.08}s">
+      <a href="${detailUrl}" class="project-card-cover" aria-label="${title} — ${t("projectDetail")}"></a>
       <div class="project-body">
         <div class="project-links">
           <a href="${repo.html_url}" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="${t("githubLabel")}">${githubIcon}</a>
           ${liveLink}
         </div>
-        <h3 class="project-title">${title}</h3>
+        <h3 class="project-title"><a href="${detailUrl}">${title}</a></h3>
         <p class="project-desc">${description}</p>
         <div class="project-tags">
           ${tags.map((tag) => `<span class="project-tag">${tag}</span>`).join("")}
         </div>
+        <a href="${detailUrl}" class="project-more">${t("projectDetail")} →</a>
       </div>
-      <div class="project-visual">${renderLaptop(repo)}</div>
+      <a href="${detailUrl}" class="project-visual">${renderLaptop(repo)}</a>
     </article>
   `;
 }
@@ -322,6 +427,8 @@ function renderProjectCard(repo, index) {
 async function loadProjects() {
   const grid = document.getElementById("projects-grid");
   if (!grid) return;
+
+  showProjectSkeletons();
 
   const projects = [...FALLBACK_PROJECTS];
 
@@ -363,6 +470,9 @@ function observeRevealElements(elements) {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("visible");
+          if (entry.target.closest(".path-list")) {
+            entry.target.closest(".path-list").classList.add("is-drawn");
+          }
           observer.unobserve(entry.target);
         }
       });
@@ -377,21 +487,64 @@ function initScrollReveal() {
   observeRevealElements(document.querySelectorAll(".reveal:not(.project-card)"));
 }
 
-function handleFormSubmit(event) {
+async function handleFormSubmit(event) {
   event.preventDefault();
 
   const form = event.target;
   const status = document.getElementById("form-status");
+  const submitBtn = form.querySelector('button[type="submit"]');
   const name = form.name.value.trim();
   const email = form.email.value.trim();
   const message = form.message.value.trim();
 
-  const subject = encodeURIComponent(`${t("mailSubject")} - ${name}`);
-  const body = encodeURIComponent(`${message}\n\n${t("mailFrom")}: ${name}\n${t("mailEmail")}: ${email}`);
-  window.location.href = `mailto:akdogankerem81@gmail.com?subject=${subject}&body=${body}`;
+  status.textContent = t("formSending");
+  status.className = "form-status";
+  if (submitBtn) submitBtn.disabled = true;
 
-  status.textContent = t("formOpening");
-  status.className = "form-status success";
+  try {
+    const response = await fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
+        name,
+        email,
+        message,
+        _subject: `${t("mailSubject")} - ${name}`,
+        _template: "table",
+      }),
+    });
+
+    if (!response.ok) throw new Error("form failed");
+
+    status.textContent = t("formSuccess");
+    status.className = "form-status success";
+    form.reset();
+  } catch {
+    const subject = encodeURIComponent(`${t("mailSubject")} - ${name}`);
+    const body = encodeURIComponent(`${message}\n\n${t("mailFrom")}: ${name}\n${t("mailEmail")}: ${email}`);
+    window.location.href = `mailto:akdogankerem81@gmail.com?subject=${subject}&body=${body}`;
+    status.textContent = t("formOpening");
+    status.className = "form-status success";
+  } finally {
+    if (submitBtn) submitBtn.disabled = false;
+  }
+}
+
+function initFormSentNotice() {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("sent") !== "1") return;
+
+  const status = document.getElementById("form-status");
+  if (status) {
+    status.textContent = t("formSuccess");
+    status.className = "form-status success";
+  }
+
+  if (window.location.hash !== "#contact") {
+    window.location.hash = "contact";
+  }
+
+  window.history.replaceState({}, "", `${window.location.pathname}#contact`);
 }
 
 function applyLang() {
@@ -415,28 +568,45 @@ function applyLang() {
     el.classList.toggle("is-active", el.dataset.lang === currentLang);
   });
 
-  const langBtn = document.getElementById("lang-toggle");
-  if (langBtn) langBtn.setAttribute("aria-label", t("langAria"));
+  document.querySelectorAll(".lang-toggle").forEach((btn) => {
+    btn.setAttribute("aria-label", t("langAria"));
+  });
 
   refreshPalette();
   renderProjects();
+  updateCaseHeader(activeCase);
+
+  const menuBtn = document.getElementById("mobile-menu-btn");
+  if (menuBtn) menuBtn.setAttribute("aria-label", t("menuOpen"));
+  const menuClose = document.getElementById("mobile-nav-close");
+  if (menuClose) menuClose.setAttribute("aria-label", t("menuClose"));
 }
 
 function initI18n() {
   applyLang();
 
-  document.getElementById("lang-toggle")?.addEventListener("click", () => {
-    currentLang = currentLang === "tr" ? "en" : "tr";
-    localStorage.setItem("akdogan-lang", currentLang);
-    applyLang();
+  document.querySelectorAll(".lang-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentLang = currentLang === "tr" ? "en" : "tr";
+      localStorage.setItem("akdogan-lang", currentLang);
+      applyLang();
+    });
   });
 }
 
 function initIntro() {
   const intro = document.getElementById("intro");
-  const countEl = document.getElementById("intro-count");
   const barEl = document.getElementById("intro-bar");
-  if (!intro) return;
+  if (!intro) {
+    document.body.classList.add("hero-in");
+    return;
+  }
+
+  if (sessionStorage.getItem("akdogan-intro-seen")) {
+    intro.remove();
+    document.body.classList.add("hero-in");
+    return;
+  }
 
   document.body.classList.add("intro-lock");
 
@@ -447,13 +617,23 @@ function initIntro() {
   function closeIntro() {
     if (done) return;
     done = true;
+    sessionStorage.setItem("akdogan-intro-seen", "1");
     intro.classList.add("is-leaving");
+    document.body.classList.add("hero-in");
     document.body.classList.remove("intro-lock");
     window.setTimeout(() => intro.remove(), 1100);
   }
 
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion) {
+    sessionStorage.setItem("akdogan-intro-seen", "1");
+    closeIntro();
+    return;
+  }
+
   intro.addEventListener("click", closeIntro);
   document.addEventListener("keydown", (event) => {
+    if (done) return;
     if (event.key === "Escape" || event.key === "Enter" || event.key === " ") {
       event.preventDefault();
       closeIntro();
@@ -463,9 +643,7 @@ function initIntro() {
   function tick(now) {
     if (done) return;
     const progress = Math.min((now - started) / duration, 1);
-    const value = Math.round(progress * 100);
-    if (countEl) countEl.textContent = String(value).padStart(2, "0");
-    if (barEl) barEl.style.width = `${value}%`;
+    if (barEl) barEl.style.width = `${Math.round(progress * 100)}%`;
     if (progress < 1) requestAnimationFrame(tick);
     else closeIntro();
   }
@@ -518,6 +696,122 @@ function initExtras() {
   initMagnetic();
   initTilt();
   initPalette();
+  initHeroParallax();
+  initSiteNav();
+  initCaseTabs();
+}
+
+function initSiteNav() {
+  const nav = document.getElementById("site-nav");
+  const hero = document.getElementById("home");
+  const links = nav?.querySelectorAll("[data-nav]");
+  if (!nav || !hero) return;
+
+  const sections = ["about", "case", "projects", "contact"]
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  const onScroll = () => {
+    const show = window.scrollY > hero.offsetHeight * 0.72;
+    nav.hidden = !show;
+    nav.classList.toggle("is-visible", show);
+
+    if (!links?.length) return;
+    let current = "";
+    sections.forEach((section) => {
+      if (window.scrollY >= section.offsetTop - 140) current = section.id;
+    });
+    links.forEach((link) => {
+      link.classList.toggle("is-active", link.dataset.nav === current);
+    });
+  };
+
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+}
+
+function initMobileMenu() {
+  const btn = document.getElementById("mobile-menu-btn");
+  const closeBtn = document.getElementById("mobile-nav-close");
+  const menu = document.getElementById("mobile-nav");
+  if (!btn || !menu) return;
+
+  const introActive = () => Boolean(document.getElementById("intro"));
+
+  const openMenu = () => {
+    menu.hidden = false;
+    menu.classList.add("is-open");
+    btn.classList.add("is-open");
+    btn.setAttribute("aria-expanded", "true");
+    if (!introActive()) document.body.classList.add("intro-lock");
+  };
+
+  const closeMenu = () => {
+    menu.hidden = true;
+    menu.classList.remove("is-open");
+    btn.classList.remove("is-open");
+    btn.setAttribute("aria-expanded", "false");
+    if (!introActive()) document.body.classList.remove("intro-lock");
+  };
+
+  closeMenu();
+
+  btn.addEventListener("click", () => {
+    if (menu.classList.contains("is-open")) closeMenu();
+    else openMenu();
+  });
+
+  closeBtn?.addEventListener("click", closeMenu);
+  menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menu.classList.contains("is-open")) closeMenu();
+  });
+}
+
+function initCaseTabs() {
+  const tabs = document.querySelectorAll(".case-tab");
+  const panels = document.querySelectorAll(".case-panel");
+  if (!tabs.length || !panels.length) return;
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const id = tab.dataset.case;
+      if (!id) return;
+      activeCase = id;
+
+      tabs.forEach((item) => {
+        const active = item === tab;
+        item.classList.toggle("is-active", active);
+        item.setAttribute("aria-selected", active ? "true" : "false");
+      });
+
+      panels.forEach((panel) => {
+        const active = panel.dataset.casePanel === id;
+        panel.hidden = !active;
+        panel.classList.toggle("is-active", active);
+      });
+
+      updateCaseHeader(id);
+    });
+  });
+}
+
+function initHeroParallax() {
+  const hero = document.querySelector(".hero");
+  const stage = document.querySelector(".hero-parallax");
+  if (!hero || !stage) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  const update = () => {
+    const rect = hero.getBoundingClientRect();
+    const travel = Math.max(rect.height * 0.55, 1);
+    const p = Math.min(1, Math.max(0, -rect.top / travel));
+    stage.style.setProperty("--hero-p", p.toFixed(3));
+  };
+
+  window.addEventListener("scroll", update, { passive: true });
+  update();
 }
 
 function initMagnetic() {
@@ -559,12 +853,13 @@ function initPalette() {
     { label: t("navHome"), href: "#home" },
     { label: t("navAbout"), href: "#about" },
     { label: t("navPath"), href: "#path" },
+    { label: t("navCase"), href: "#case" },
     { label: t("navProjects"), href: "#projects" },
     { label: t("navContact"), href: "#contact" },
     { label: "Akdogan SCADA", href: "https://github.com/KeremAKDOGAN81/Akdogan-SCADA" },
     { label: "TMMT Assembly", href: "https://github.com/KeremAKDOGAN81/TMMT-Assembly-Monitor" },
     { label: "UniMan", href: "https://github.com/KeremAKDOGAN81/UniMan" },
-    { label: "Statix", href: "https://github.com/KeremAKDOGAN81/Statix" },
+    { label: t("paletteLinkedin"), href: LINKEDIN_URL },
     { label: t("paletteGithub"), href: "https://github.com/KeremAKDOGAN81" },
     { label: t("paletteMail"), href: "mailto:akdogankerem81@gmail.com" },
   ];
@@ -697,7 +992,7 @@ function initCursor() {
   });
 
   document.addEventListener("mouseover", (event) => {
-    const hoverable = event.target.closest("a, button, .btn-submit, .project-card");
+    const hoverable = event.target.closest("a, button, .btn-submit, .project-card, .shot-open");
     targetScale = hoverable ? 1.7 : 1;
   });
 
@@ -723,10 +1018,12 @@ function initCursor() {
 document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("year").textContent = new Date().getFullYear();
   initI18n();
+  initMobileMenu();
   initIntro();
   initCursor();
   initScrollReveal();
   initExtras();
+  initFormSentNotice();
   loadProjects();
 
   const form = document.getElementById("contact-form");

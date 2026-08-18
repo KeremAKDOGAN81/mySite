@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Kerem Akdoğan">
+  <title>Proje — Kerem Akdoğan</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="project-page">
+  <div class="noise-overlay" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor-ring"></span>
+    <span class="cursor-dot"></span>
+  </div>
+
+  <header class="project-topbar project-topbar--detail">
+    <a href="index.html" class="site-nav-brand">KA</a>
+    <a href="index.html#projects" class="project-back" data-i18n="backProjects">← Projelere dön</a>
+    <div class="project-topbar-actions">
+      <a href="index.html#contact" class="project-topbar-link" data-i18n="navContact">İletişim</a>
+      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">
+        <span data-lang="tr" class="is-active">TR</span>
+        <span data-lang="en">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="project-root" class="project-detail" aria-live="polite">
+    <p class="project-loading" data-i18n="loading">Yükleniyor...</p>
+  </main>
+
+  <footer class="site-footer">
+    <a href="index.html" class="footer-mark">AKDOGAN</a>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="index.html" data-i18n="homeLink">Ana sayfa</a>
+      <a href="index.html#projects" data-i18n="navProjects">Projeler</a>
+      <a href="index.html#contact" data-i18n="navContact">İletişim</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/keremakdo%C4%9Fan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:akdogankerem81@gmail.com">Mail</a>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Kerem Akdoğan</p>
+    </div>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/lightbox.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>

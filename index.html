@@ -6,16 +6,45 @@
   <meta name="description" content="Kerem Akdoğan — Bilgisayar Programcılığı öğrencisi, Front-End geliştirici portfolyosu.">
   <meta name="author" content="Kerem Akdoğan">
   <title>Kerem Akdoğan — Portfolyo</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0b'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='32' font-family='Arial Black' fill='%23ece8df'%3EKA%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta property="og:title" content="Kerem Akdoğan — Portfolyo">
-  <meta property="og:description" content="Bilgisayar Programcılığı öğrencisi. Front-End, SCADA, analitik ve mobil odaklı projeler.">
+  <meta property="og:description" content="Bilgisayar Programcılığı öğrencisi. Front-End, SCADA, dijital ikiz ve mobil odaklı projeler.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="http://akdogankerem.somee.com/">
+  <meta property="og:image" content="http://akdogankerem.somee.com/assets/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="675">
+  <meta property="og:locale" content="tr_TR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kerem Akdoğan — Portfolyo">
+  <meta name="twitter:description" content="Bilgisayar Programcılığı öğrencisi. Front-End, SCADA, dijital ikiz ve mobil odaklı projeler.">
+  <meta name="twitter:image" content="http://akdogankerem.somee.com/assets/og-cover.png">
+  <link rel="canonical" href="http://akdogankerem.somee.com/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kerem Akdoğan",
+    "url": "http://akdogankerem.somee.com/",
+    "image": "http://akdogankerem.somee.com/assets/profile.jpg",
+    "email": "mailto:akdogankerem81@gmail.com",
+    "jobTitle": "Front-End Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Düzce", "addressCountry": "TR" },
+    "sameAs": [
+      "https://github.com/KeremAKDOGAN81",
+      "https://www.linkedin.com/in/keremakdo%C4%9Fan/"
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <div class="noise-overlay" aria-hidden="true"></div>
   <div class="progress" id="progress" aria-hidden="true"></div>
 
   <div class="cursor" id="cursor" aria-hidden="true">
@@ -23,166 +52,305 @@
     <span class="cursor-dot"></span>
   </div>
 
-  <div class="intro" id="intro" aria-hidden="true">
-    <span class="intro-count" id="intro-count">00</span>
-    <div class="intro-eye">
-      <span class="intro-ring"></span>
-      <span class="intro-dot"></span>
+  <header class="site-nav" id="site-nav" hidden>
+    <a href="#home" class="site-nav-brand magnetic">KA</a>
+    <nav class="site-nav-links" aria-label="Ana navigasyon">
+      <a href="#about" data-nav="about" data-i18n="navAbout">Hakkımda</a>
+      <a href="#case" data-nav="case" data-i18n="navCase">Case</a>
+      <a href="#projects" data-nav="projects" data-i18n="navProjects">Projeler</a>
+      <a href="#contact" data-nav="contact" data-i18n="navContact">İletişim</a>
+    </nav>
+    <div class="site-nav-end">
+      <button type="button" class="lang-toggle" data-i18n-aria="langAria" aria-label="Switch to English">
+        <span data-lang="tr" class="is-active">TR</span>
+        <span data-lang="en">EN</span>
+      </button>
+      <a href="#contact" class="btn-outline site-nav-cta magnetic" data-i18n="contactBtn">ILETISIME GEC</a>
     </div>
-    <h1 class="intro-name">
-      <span>KEREM</span>
-      <span>AKDOĞAN</span>
+  </header>
+
+  <div class="intro" id="intro" aria-hidden="true">
+    <h1 class="intro-motto">
+      <span class="intro-clip"><span data-i18n="introMotto1">HIZLI</span></span>
+      <span class="intro-clip"><span data-i18n="introMotto2">TEMIZ</span></span>
+      <span class="intro-clip"><span data-i18n="introMotto3">GUVENILIR</span></span>
     </h1>
-    <p class="intro-line" data-i18n="introLine">Tıkla veya bekle</p>
     <div class="intro-bar"><span id="intro-bar"></span></div>
   </div>
 
   <section id="home" class="hero section">
     <header class="corner-nav">
-      <a href="#contact" class="btn-outline magnetic" data-i18n="contactBtn">İLETİŞİME GEÇ</a>
-      <nav class="landing-nav">
+      <a href="#contact" class="btn-outline magnetic" data-i18n="contactBtn">ILETISIME GEC</a>
+      <nav class="landing-nav" aria-label="Hero navigasyon">
         <a href="#about" data-i18n="navAbout">Hakkımda</a>
+        <a href="#case" data-i18n="navCase">Case</a>
         <a href="#projects" data-i18n="navProjects">Projeler</a>
         <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/keremakdo%C4%9Fan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="mailto:akdogankerem81@gmail.com">Mail</a>
-        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">
+        <button type="button" class="lang-toggle" data-i18n-aria="langAria" aria-label="Switch to English">
           <span data-lang="tr" class="is-active">TR</span>
           <span data-lang="en">EN</span>
         </button>
-        <button type="button" class="kbd-hint" id="open-palette" data-i18n-aria="openPalette" aria-label="Komut paletini aç">Ctrl K</button>
+        <button type="button" class="kbd-hint desktop-only" id="open-palette" data-i18n-aria="openPalette" aria-label="Komut paletini aç">Ctrl K</button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" data-i18n-aria="menuOpen" aria-label="Menüyü aç">
+          <span></span><span></span>
+        </button>
       </nav>
     </header>
 
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Mobil menü">
+      <button type="button" class="mobile-nav-close" id="mobile-nav-close" data-i18n-aria="menuClose" aria-label="Menüyü kapat">×</button>
+      <a href="#about" data-i18n="navAbout">Hakkımda</a>
+      <a href="#case" data-i18n="navCase">Case</a>
+      <a href="#projects" data-i18n="navProjects">Projeler</a>
+      <a href="#contact" data-i18n="navContact">İletişim</a>
+      <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/keremakdo%C4%9Fan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:akdogankerem81@gmail.com">Mail</a>
+      <button type="button" class="lang-toggle mobile-nav-lang" data-i18n-aria="langAria" aria-label="Switch to English">
+        <span data-lang="tr" class="is-active">TR</span>
+        <span data-lang="en">EN</span>
+      </button>
+    </nav>
+
     <div class="hero-smoke" aria-hidden="true"></div>
     <div class="hero-stage">
-      <h1 class="hero-name">
-        <span class="name-line">KEREM</span>
-        <span class="name-line">AKDOĞAN</span>
-      </h1>
-      <div class="hero-avatar-wrap">
-        <div class="hero-avatar">
-          <img src="assets/profile.jpg" alt="Kerem Akdoğan profil fotoğrafı" width="180" height="180">
+      <div class="hero-parallax">
+        <h1 class="hero-name">
+          <span class="name-clip"><span class="name-line">KEREM</span></span>
+          <span class="name-clip"><span class="name-line">AKDOGAN</span></span>
+        </h1>
+        <div class="hero-avatar-wrap">
+          <div class="hero-avatar">
+            <img src="assets/profile.jpg" alt="Kerem Akdoğan profil fotoğrafı" width="180" height="180">
+          </div>
+          <span class="open-badge" data-i18n="openBadge">Staj / freelance</span>
         </div>
-        <span class="open-badge" data-i18n="openBadge">Müsaitim — DM veya Mail Gönder</span>
       </div>
     </div>
 
     <footer class="corner-copy">
       <p class="landing-bio" data-i18n-html="landingBio">
-        Sakarya Uygulamalı Bilimler'de <strong>Bilgisayar Programcılığı</strong> öğrencisiyim, şu an müsaitim.
+        <strong>Web arayüzleri ve saha panelleri</strong> yazıyorum.
       </p>
       <p class="landing-focus" data-i18n="landingFocus">
-        Arayüzler ve kullanıcı deneyimleri üzerine odaklı, Düzce / Türkiye'den çalışıyorum.
+        Bilgisayar Programcılığı öğrencisi, Düzce / Türkiye. Staj ve freelance için açığım.
       </p>
     </footer>
   </section>
 
   <section id="about" class="about section">
-    <h2 class="manifesto reveal" data-i18n-html="manifesto">
-      HIZLI,<br>
-      TEMİZ,<br>
-      GÜVENİLİR.
-    </h2>
+    <p class="now-kicker about-kicker reveal" data-i18n="aboutKicker">HAKKIMDA</p>
+    <blockquote class="manifesto reveal">
+      <p data-i18n-html="manifesto">Yazılım, sanat ve<br>mühendisliğin birleşimidir.</p>
+      <footer>
+        <cite data-i18n="manifestoCite">Bill Gates</cite>
+      </footer>
+    </blockquote>
 
     <div class="about-grid reveal">
       <div class="about-bio">
-        <p data-i18n-html="about1">Kerem Akdoğan. <strong>Düzce</strong>’de yaşıyorum, Sakarya Uygulamalı Bilimler’de Bilgisayar Programcılığı okuyorum.</p>
-        <p data-i18n-html="about2">Yazılıma <strong>C++</strong> ile başladım. Önce mantık ve algoritma, sonra HTML, CSS ve JavaScript ile ekran. Şu an okulun yanında kendi işlerimi yazıyorum: bir SCADA paneli, bir öğrenci uygulaması, bir montaj hattı izleme aracı, bir mağaza analitiği. Hepsi gerçek bir işe yaraması için çıktı, vitrin için değil.</p>
-        <p data-i18n="about3">Kodun okunabilir olmasına dikkat ederim. Çalışsın, sade kalsın, karşındaki kişi kaybolmasın yeter. Slogan üretmekten çok bir şeyi bitirmeyi tercih ederim.</p>
-        <p data-i18n="about4">Boş zamanımda anime izlerim, rekabetçi oyunlar oynarım, müzik açarım. Şu sıralar React ve Tailwind öğreniyorum. Staj ya da freelance bir iş çıkarsa yazman yeterli.</p>
+        <p data-i18n-html="about1">Adım Kerem Akdoğan — <strong>Sakarya Uygulamalı Bilimler Üniversitesi</strong>'nde Bilgisayar Programcılığı okuyorum ve önümüzdeki dönem eğitimime Polonya'da Erasmus yaparak devam edeceğim.</p>
+        <p data-i18n-html="about2">Küçük yaştan beri bilgisayara ilgim var; sadece merak etmekle kalmadım, yıllardır aktif kullanıyorum. Yazılıma <strong>C++</strong> ile girdim, temeli oturttuktan sonra front-end öğrenerek devam ettim; bu süre boyunca okulda ve kendi başıma farklı alanlarda projeler geliştirdim.</p>
+        <p data-i18n="about3">Şu an belirli bir sektör hedefim yok — web, saha yazılımı ya da başka bir alan fark etmez; hangi alanda çalışmaya başlarsam başlayayım, o işin içinde en iyisi olmaya çalışacağım.</p>
+        <p data-i18n="about4">Staj ve freelance için açığım. Web arayüzü, saha paneli veya küçük ölçekli bir yazılım ihtiyacı olan ekiplerle çalışabilirim; okulun yanında gerçek projede deneyim kazanmak istiyorum.</p>
       </div>
       <div class="about-skills">
         <div>
+          <h3 data-i18n="skillFocus">Odak</h3>
+          <ul class="skill-chips">
+            <li>SCADA</li>
+            <li>Operatör UI</li>
+            <li>Canlı veri</li>
+            <li>PWA</li>
+          </ul>
+        </div>
+        <div>
           <h3>Frontend</h3>
-          <p>HTML5, CSS3, JavaScript (ES6+), Responsive UI, PWA</p>
+          <ul class="skill-chips">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+          </ul>
         </div>
         <div>
           <h3 data-i18n="skillLang">Diller &amp; Backend</h3>
-          <p>C++, C#, PHP, REST API, MySQL</p>
+          <ul class="skill-chips">
+            <li>C++</li>
+            <li>C#</li>
+            <li>PHP</li>
+            <li>REST API</li>
+            <li>MySQL</li>
+          </ul>
         </div>
         <div>
           <h3 data-i18n="skillTools">Araçlar</h3>
-          <p>Git / GitHub, .NET MAUI, Visual Studio, VS Code</p>
+          <ul class="skill-chips">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>.NET MAUI</li>
+            <li>Visual Studio</li>
+            <li>VS Code</li>
+          </ul>
         </div>
         <div>
           <h3 data-i18n="skillNext">Sıradaki</h3>
-          <p>React, Next.js, TypeScript, React Native, Tailwind</p>
+          <ul class="skill-chips">
+            <li>React</li>
+            <li>Next.js</li>
+            <li>TypeScript</li>
+            <li>React Native</li>
+            <li>Tailwind</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
-
-  <section class="now" data-i18n-aria="nowAria" aria-label="Şu an">
-    <p class="now-kicker" data-i18n="nowKicker">ŞU AN</p>
-    <p class="now-text reveal" data-i18n="nowText">TMMT Assembly üzerinde çalışıyorum. Paralelinde React ve Tailwind öğreniyorum. Staj / freelance için açığım.</p>
-  </section>
-
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C#</span><span>SCADA</span><span>.NET MAUI</span><span>PHP</span><span>Git</span><span>PWA</span><span>React*</span><span>Clean Code</span>
-      <span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C#</span><span>SCADA</span><span>.NET MAUI</span><span>PHP</span><span>Git</span><span>PWA</span><span>React*</span><span>Clean Code</span>
-    </div>
-  </div>
 
   <section id="path" class="path">
     <header class="projects-header reveal">
       <h2 class="section-heading" data-i18n="pathTitle">YOL</h2>
-      <p class="section-sub" data-i18n="pathSub">Nereden geldim, nereye gidiyorum — kopya bir CV değil, gerçek rota.</p>
+      <p class="section-sub" data-i18n="pathSub">C++. Ekran. Saha.</p>
     </header>
     <ol class="path-list">
-      <li class="reveal"><span>01</span><div><strong data-i18n="path1t">C++ ile giriş</strong><p data-i18n="path1">Algoritma, bellek, temiz kod. Yazılımı görselden önce mantık olarak öğrendim.</p></div></li>
-      <li class="reveal"><span>02</span><div><strong>Front-End</strong><p data-i18n="path2">HTML, CSS, JS ile arayüz. Performans ve okunabilirlik aynı anda.</p></div></li>
-      <li class="reveal"><span>03</span><div><strong data-i18n="path3t">Saha sistemleri</strong><p data-i18n="path3">SCADA, dijital ikiz, analitik paneller. Gerçek problem, gerçek kullanıcı.</p></div></li>
-      <li class="reveal"><span>04</span><div><strong data-i18n="path4t">Hedef: mobil</strong><p data-i18n="path4">React, React Native. Büyük ölçekli ürünler. Hâlâ yoldayım.</p></div></li>
+      <li class="reveal reveal-left"><span>01</span><div><strong data-i18n="path1t">C++ ile giriş</strong><p data-i18n="path1">Algoritma ve temiz kod.</p></div></li>
+      <li class="reveal reveal-left"><span>02</span><div><strong data-i18n="path2t">Front-End</strong><p data-i18n="path2">HTML, CSS, JS.</p></div></li>
+      <li class="reveal reveal-left"><span>03</span><div><strong data-i18n="path3t">Saha sistemleri</strong><p data-i18n="path3">SCADA, dijital ikiz, canlı panel.</p></div></li>
+      <li class="reveal reveal-left"><span>04</span><div><strong data-i18n="path4t">Sıradaki</strong><p data-i18n="path4">React, React Native.</p></div></li>
     </ol>
   </section>
 
-  <section class="stats" data-i18n-aria="statsAria" aria-label="Özet">
-    <div class="stat reveal">
-      <strong>4</strong>
-      <span data-i18n="statPinned">Pinli proje</span>
-    </div>
-    <div class="stat reveal">
-      <strong>C++</strong>
-      <span data-i18n="statAlgo">Algoritma temeli</span>
-    </div>
-    <div class="stat reveal">
-      <strong>WEB</strong>
-      <span data-i18n="statWeb">Arayüz + panel</span>
-    </div>
-    <div class="stat reveal">
-      <strong data-i18n="statOpenLabel">AÇIK</strong>
-      <span data-i18n="statOpen">Staj / freelance</span>
+  <section class="transition">
+    <div class="transition-inner reveal reveal-scale">
+      <p class="transition-text" data-i18n="transition">Geliştiriyorum.</p>
+      <p class="transition-sub" data-i18n="transitionSub">Web arayüzü, saha paneli ve küçük araçlar.</p>
+      <p class="transition-projects" data-i18n="transitionProjects">SCADA · TMMT · UniMan</p>
     </div>
   </section>
 
-  <section class="transition" aria-hidden="true">
-    <div class="transition-inner">
-      <div class="eye-icon eye-icon-large">
-        <span class="eye-outer"></span>
-        <span class="eye-pupil"></span>
+  <section id="case" class="case">
+    <header class="projects-header reveal">
+      <p class="now-kicker" data-i18n="caseKicker">CASE STUDIES</p>
+      <h2 class="section-heading" id="case-heading" data-i18n="caseTitle">AKDOGAN SCADA</h2>
+      <p class="section-sub" id="case-sub" data-i18n="caseSub">Küçük hatlar için web SCADA.</p>
+      <p class="case-intro reveal" id="case-intro" data-i18n="caseIntro">Pahalı lisanslı HMI yerine web paneli. Canlı KPI, trend, alarm.</p>
+    </header>
+
+    <div class="case-tabs reveal" role="tablist" aria-label="Case studies">
+      <button type="button" class="case-tab is-active" role="tab" aria-selected="true" data-case="scada" data-i18n="caseTabScada">SCADA</button>
+      <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="tmmt" data-i18n="caseTabTmmt">TMMT</button>
+      <button type="button" class="case-tab" role="tab" aria-selected="false" data-case="uniman" data-i18n="caseTabUniman">UNIMAN</button>
+    </div>
+
+    <div class="case-grid case-panel is-active" data-case-panel="scada">
+      <ol class="case-steps">
+        <li class="reveal">
+          <span>01</span>
+          <strong data-i18n="case1t">Problem</strong>
+          <p data-i18n="case1">Operatör sıcaklık ve basıncı farklı ekranlardan takip ediyordu. Excel ve eski HMI yavaş; alarm geç geliyordu.</p>
+        </li>
+        <li class="reveal">
+          <span>02</span>
+          <strong data-i18n="case2t">Çözüm</strong>
+          <p data-i18n="case2">Web tabanlı panel: canlı KPI kartları, trend grafiği, alarm listesi. C# + JavaScript, Somee üzerinde.</p>
+        </li>
+        <li class="reveal">
+          <span>03</span>
+          <strong data-i18n="case3t">Sonuç</strong>
+          <p data-i18n="case3">Canlı: keremscada.somee.com — Hat-1 fırın KPI, trend ve alarm tek ekranda. PWA (tablet) sırada.</p>
+        </li>
+      </ol>
+      <div class="case-shot">
+        <a href="project.html?p=Akdogan-SCADA" class="case-visual case-visual--scada reveal reveal-scale">
+          <span class="shot-media shot-media--hero"><img src="assets/projects/scada/dashboard.png" alt="Akdogan SCADA ana panel" width="1280" height="800"></span>
+          <span class="case-detail-cta" data-i18n="caseDetail">Detay sayfası →</span>
+        </a>
+        <div class="case-thumbs" aria-hidden="true">
+          <img src="assets/projects/scada/kpi.png" alt="" width="640" height="400">
+          <img src="assets/projects/scada/chart.png" alt="" width="640" height="400">
+        </div>
       </div>
-      <p class="transition-text" data-i18n="transition">Geliştiriyorum.</p>
+    </div>
+
+    <div class="case-grid case-panel" data-case-panel="tmmt" hidden>
+      <ol class="case-steps">
+        <li class="reveal">
+          <span>01</span>
+          <strong data-i18n="caseT1t">Problem</strong>
+          <p data-i18n="caseT1">OEE, SPC ve Andon ayrı yerlerde; hat durunca resim geç oluşuyordu.</p>
+        </li>
+        <li class="reveal">
+          <span>02</span>
+          <strong data-i18n="caseT2t">Çözüm</strong>
+          <p data-i18n="caseT2">Altı istasyonlu dijital ikiz: WebSocket ile canlı kartlar, SPC grafiği, Kaizen biletleri.</p>
+        </li>
+        <li class="reveal">
+          <span>03</span>
+          <strong data-i18n="caseT3t">Sonuç</strong>
+          <p data-i18n="caseT3">Altı istasyon (Pres → PHEV) tek operatör ekranında. Canlı demo yok; kaynak GitHub'da.</p>
+        </li>
+      </ol>
+      <div class="case-shot">
+        <a href="project.html?p=TMMT-Assembly-Monitor" class="case-visual case-visual--tmmt reveal reveal-scale">
+          <span class="shot-media shot-media--hero"><img src="assets/projects/tmmt/stations.png" alt="TMMT montaj hattı" width="1280" height="800"></span>
+          <span class="case-detail-cta" data-i18n="caseDetail">Detay sayfası →</span>
+        </a>
+        <div class="case-thumbs" aria-hidden="true">
+          <img src="assets/projects/tmmt/dashboard.png" alt="" width="640" height="400">
+          <img src="assets/projects/tmmt/oee-spc.png" alt="" width="640" height="400">
+        </div>
+      </div>
+    </div>
+
+    <div class="case-grid case-panel" data-case-panel="uniman" hidden>
+      <ol class="case-steps">
+        <li class="reveal">
+          <span>01</span>
+          <strong data-i18n="caseU1t">Problem</strong>
+          <p data-i18n="caseU1">Finalden kaç almalıyım her dönem Excel'de sıfırdan. Formül kayıyor, ağırlık unutuluyor.</p>
+        </li>
+        <li class="reveal">
+          <span>02</span>
+          <strong data-i18n="caseU2t">Çözüm</strong>
+          <p data-i18n="caseU2">Tek sayfa: vize/final hedefi, GPA, devamsızlık, ders programı. Vanilla JS, tarayıcıda kalsın.</p>
+        </li>
+        <li class="reveal">
+          <span>03</span>
+          <strong data-i18n="caseU3t">Sonuç</strong>
+          <p data-i18n="caseU3">GitHub Pages'te canlı. Sınıf arkadaşlarından geri bildirim; vize/final en çok kullanılan kısım.</p>
+        </li>
+      </ol>
+      <div class="case-shot">
+        <a href="project.html?p=UniMan" class="case-visual case-visual--uniman reveal reveal-scale">
+          <span class="shot-media shot-media--hero"><img src="assets/projects/uniman/home.png" alt="UniMan ana ekran" width="1280" height="800"></span>
+          <span class="case-detail-cta" data-i18n="caseDetail">Detay sayfası →</span>
+        </a>
+        <div class="case-thumbs" aria-hidden="true">
+          <img src="assets/projects/uniman/grades.png" alt="" width="640" height="400">
+          <img src="assets/projects/uniman/gpa.png" alt="" width="640" height="400">
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="projects" class="projects">
     <header class="projects-header reveal">
-      <h2 class="section-heading" data-i18n="projectsTitle">PROJELERIM</h2>
+      <p class="projects-kicker" data-i18n="projectsKicker">SECILMIS ISLER</p>
+      <h2 class="section-heading section-heading--mega" data-i18n="projectsTitle">PROJELERIM</h2>
       <p class="section-sub" data-i18n="projectsSub">
-        Gerçek dünya problemlerine çözüm üreten pinli işler — her kart GitHub'daki seçilmiş bir proje.
+        Gerçek işler. Pinli GitHub projeleri.
       </p>
     </header>
-    <div id="projects-grid" class="projects-grid" aria-live="polite">
-      <div class="project-loading" data-i18n="projectsLoading">Projeler yükleniyor...</div>
-    </div>
+    <div id="projects-grid" class="projects-grid" aria-live="polite"></div>
   </section>
 
   <section id="contact" class="contact">
-    <header class="contact-header reveal">
-      <h2 class="section-heading" data-i18n="contactTitle">BIRLIKTE CALISALIM.</h2>
-      <p class="section-sub" data-i18n="contactSub">Yeni bir proje fikrin mi var? Formu doldur veya doğrudan mail at.</p>
-    </header>
+    <div class="contact-hero reveal">
+      <p class="contact-kicker" data-i18n="contactKicker">BIRLIKTE URETELIM</p>
+      <h2 class="contact-title" data-i18n="contactTitle">BIRLIKTE CALISALIM.</h2>
+      <p class="contact-lead" data-i18n="contactSub">Staj, freelance veya küçük bir panel.</p>
+    </div>
 
     <div class="contact-layout reveal">
       <div class="contact-info">
@@ -192,11 +360,16 @@
           <button type="button" class="copy-btn" id="copy-email" data-i18n="copy">Kopyala</button>
         </div>
         <div class="info-item">
+          <span class="info-label" data-i18n="workLabel">Açığım</span>
+          <span data-i18n="workOpen">Staj ve freelance. Arayüz, saha paneli, küçük araç.</span>
+        </div>
+        <div class="info-item">
           <span class="info-label" data-i18n="location">Konum</span>
           <span>Düzce / Türkiye</span>
         </div>
         <div class="social-row">
           <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/keremakdo%C4%9Fan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="mailto:akdogankerem81@gmail.com">Mail</a>
         </div>
       </div>
@@ -221,8 +394,22 @@
   </section>
 
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Kerem Akdoğan.</p>
-    <p class="colophon"><span data-i18n="colophon">Vanilla HTML / CSS / JS · Somee · Framework yok</span> · <button type="button" class="text-btn" id="to-top" data-i18n="toTop">Yukarı</button></p>
+    <a href="#home" class="footer-mark">AKDOGAN</a>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#about" data-i18n="navAbout">Hakkımda</a>
+      <a href="#case" data-i18n="navCase">Case</a>
+      <a href="#projects" data-i18n="navProjects">Projeler</a>
+      <a href="#contact" data-i18n="navContact">İletişim</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/keremakdo%C4%9Fan/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:akdogankerem81@gmail.com">Mail</a>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Kerem Akdoğan · <span data-i18n="colophon">Vanilla HTML / CSS / JS · Somee · Framework yok</span></p>
+      <button type="button" class="text-btn" id="to-top" data-i18n="toTop">Yukarı</button>
+    </div>
   </footer>
 
   <aside class="hud" aria-label="Durum">
@@ -239,6 +426,7 @@
     </div>
   </div>
 
+  <script src="js/projects-data.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

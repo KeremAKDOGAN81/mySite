@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0b0b"/>
+  <rect width="1200" height="630" fill="url(#g)" opacity="0.9"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141810"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
+    </linearGradient>
+  </defs>
+  <text x="80" y="280" fill="#ece8df" font-family="Arial Black, sans-serif" font-size="118" letter-spacing="4">KEREM</text>
+  <text x="80" y="410" fill="#ece8df" font-family="Arial Black, sans-serif" font-size="118" letter-spacing="4">AKDOGAN</text>
+  <text x="80" y="500" fill="#c8ff3d" font-family="Arial, sans-serif" font-size="28" letter-spacing="8">PORTFOLYO</text>
+  <text x="80" y="560" fill="#8a8a8a" font-family="Arial, sans-serif" font-size="22">Front-End · SCADA · Dijital Ikiz</text>
+  <rect x="920" y="80" width="200" height="200" rx="36" fill="#1a2410" stroke="#c8ff3d" stroke-width="3" opacity="0.9"/>
+  <text x="1020" y="195" text-anchor="middle" fill="#c8ff3d" font-family="Arial Black, sans-serif" font-size="72">KA</text>
+</svg>
