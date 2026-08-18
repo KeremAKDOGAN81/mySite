@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kerem Akdoğan — Bilgisayar Programcılığı öğrencisi, Front-End geliştirici portfolyosu.">
+  <meta name="author" content="Kerem Akdoğan">
+  <title>Kerem Akdoğan — Portfolyo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0b'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='32' font-family='Arial Black' fill='%23ece8df'%3EKA%3C/text%3E%3C/svg%3E">
+  <meta property="og:title" content="Kerem Akdoğan — Portfolyo">
+  <meta property="og:description" content="Bilgisayar Programcılığı öğrencisi. Front-End, SCADA, analitik ve mobil odaklı projeler.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor-ring"></span>
+    <span class="cursor-dot"></span>
+  </div>
+
+  <div class="intro" id="intro" aria-hidden="true">
+    <span class="intro-count" id="intro-count">00</span>
+    <div class="intro-eye">
+      <span class="intro-ring"></span>
+      <span class="intro-dot"></span>
+    </div>
+    <h1 class="intro-name">
+      <span>KEREM</span>
+      <span>AKDOĞAN</span>
+    </h1>
+    <p class="intro-line" data-i18n="introLine">Tıkla veya bekle</p>
+    <div class="intro-bar"><span id="intro-bar"></span></div>
+  </div>
+
+  <section id="home" class="hero section">
+    <header class="corner-nav">
+      <a href="#contact" class="btn-outline magnetic" data-i18n="contactBtn">İLETİŞİME GEÇ</a>
+      <nav class="landing-nav">
+        <a href="#about" data-i18n="navAbout">Hakkımda</a>
+        <a href="#projects" data-i18n="navProjects">Projeler</a>
+        <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:akdogankerem81@gmail.com">Mail</a>
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch to English">
+          <span data-lang="tr" class="is-active">TR</span>
+          <span data-lang="en">EN</span>
+        </button>
+        <button type="button" class="kbd-hint" id="open-palette" data-i18n-aria="openPalette" aria-label="Komut paletini aç">Ctrl K</button>
+      </nav>
+    </header>
+
+    <div class="hero-smoke" aria-hidden="true"></div>
+    <div class="hero-stage">
+      <h1 class="hero-name">
+        <span class="name-line">KEREM</span>
+        <span class="name-line">AKDOĞAN</span>
+      </h1>
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar">
+          <img src="assets/profile.jpg" alt="Kerem Akdoğan profil fotoğrafı" width="180" height="180">
+        </div>
+        <span class="open-badge" data-i18n="openBadge">Müsaitim — DM veya Mail Gönder</span>
+      </div>
+    </div>
+
+    <footer class="corner-copy">
+      <p class="landing-bio" data-i18n-html="landingBio">
+        Sakarya Uygulamalı Bilimler'de <strong>Bilgisayar Programcılığı</strong> öğrencisiyim, şu an müsaitim.
+      </p>
+      <p class="landing-focus" data-i18n="landingFocus">
+        Arayüzler ve kullanıcı deneyimleri üzerine odaklı, Düzce / Türkiye'den çalışıyorum.
+      </p>
+    </footer>
+  </section>
+
+  <section id="about" class="about section">
+    <h2 class="manifesto reveal" data-i18n-html="manifesto">
+      HIZLI,<br>
+      TEMİZ,<br>
+      GÜVENİLİR.
+    </h2>
+
+    <div class="about-grid reveal">
+      <div class="about-bio">
+        <p data-i18n-html="about1">Kerem Akdoğan. <strong>Düzce</strong>’de yaşıyorum, Sakarya Uygulamalı Bilimler’de Bilgisayar Programcılığı okuyorum.</p>
+        <p data-i18n-html="about2">Yazılıma <strong>C++</strong> ile başladım. Önce mantık ve algoritma, sonra HTML, CSS ve JavaScript ile ekran. Şu an okulun yanında kendi işlerimi yazıyorum: bir SCADA paneli, bir öğrenci uygulaması, bir montaj hattı izleme aracı, bir mağaza analitiği. Hepsi gerçek bir işe yaraması için çıktı, vitrin için değil.</p>
+        <p data-i18n="about3">Kodun okunabilir olmasına dikkat ederim. Çalışsın, sade kalsın, karşındaki kişi kaybolmasın yeter. Slogan üretmekten çok bir şeyi bitirmeyi tercih ederim.</p>
+        <p data-i18n="about4">Boş zamanımda anime izlerim, rekabetçi oyunlar oynarım, müzik açarım. Şu sıralar React ve Tailwind öğreniyorum. Staj ya da freelance bir iş çıkarsa yazman yeterli.</p>
+      </div>
+      <div class="about-skills">
+        <div>
+          <h3>Frontend</h3>
+          <p>HTML5, CSS3, JavaScript (ES6+), Responsive UI, PWA</p>
+        </div>
+        <div>
+          <h3 data-i18n="skillLang">Diller &amp; Backend</h3>
+          <p>C++, C#, PHP, REST API, MySQL</p>
+        </div>
+        <div>
+          <h3 data-i18n="skillTools">Araçlar</h3>
+          <p>Git / GitHub, .NET MAUI, Visual Studio, VS Code</p>
+        </div>
+        <div>
+          <h3 data-i18n="skillNext">Sıradaki</h3>
+          <p>React, Next.js, TypeScript, React Native, Tailwind</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="now" data-i18n-aria="nowAria" aria-label="Şu an">
+    <p class="now-kicker" data-i18n="nowKicker">ŞU AN</p>
+    <p class="now-text reveal" data-i18n="nowText">TMMT Assembly üzerinde çalışıyorum. Paralelinde React ve Tailwind öğreniyorum. Staj / freelance için açığım.</p>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C#</span><span>SCADA</span><span>.NET MAUI</span><span>PHP</span><span>Git</span><span>PWA</span><span>React*</span><span>Clean Code</span>
+      <span>C++</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>C#</span><span>SCADA</span><span>.NET MAUI</span><span>PHP</span><span>Git</span><span>PWA</span><span>React*</span><span>Clean Code</span>
+    </div>
+  </div>
+
+  <section id="path" class="path">
+    <header class="projects-header reveal">
+      <h2 class="section-heading" data-i18n="pathTitle">YOL</h2>
+      <p class="section-sub" data-i18n="pathSub">Nereden geldim, nereye gidiyorum — kopya bir CV değil, gerçek rota.</p>
+    </header>
+    <ol class="path-list">
+      <li class="reveal"><span>01</span><div><strong data-i18n="path1t">C++ ile giriş</strong><p data-i18n="path1">Algoritma, bellek, temiz kod. Yazılımı görselden önce mantık olarak öğrendim.</p></div></li>
+      <li class="reveal"><span>02</span><div><strong>Front-End</strong><p data-i18n="path2">HTML, CSS, JS ile arayüz. Performans ve okunabilirlik aynı anda.</p></div></li>
+      <li class="reveal"><span>03</span><div><strong data-i18n="path3t">Saha sistemleri</strong><p data-i18n="path3">SCADA, dijital ikiz, analitik paneller. Gerçek problem, gerçek kullanıcı.</p></div></li>
+      <li class="reveal"><span>04</span><div><strong data-i18n="path4t">Hedef: mobil</strong><p data-i18n="path4">React, React Native. Büyük ölçekli ürünler. Hâlâ yoldayım.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="stats" data-i18n-aria="statsAria" aria-label="Özet">
+    <div class="stat reveal">
+      <strong>4</strong>
+      <span data-i18n="statPinned">Pinli proje</span>
+    </div>
+    <div class="stat reveal">
+      <strong>C++</strong>
+      <span data-i18n="statAlgo">Algoritma temeli</span>
+    </div>
+    <div class="stat reveal">
+      <strong>WEB</strong>
+      <span data-i18n="statWeb">Arayüz + panel</span>
+    </div>
+    <div class="stat reveal">
+      <strong data-i18n="statOpenLabel">AÇIK</strong>
+      <span data-i18n="statOpen">Staj / freelance</span>
+    </div>
+  </section>
+
+  <section class="transition" aria-hidden="true">
+    <div class="transition-inner">
+      <div class="eye-icon eye-icon-large">
+        <span class="eye-outer"></span>
+        <span class="eye-pupil"></span>
+      </div>
+      <p class="transition-text" data-i18n="transition">Geliştiriyorum.</p>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <header class="projects-header reveal">
+      <h2 class="section-heading" data-i18n="projectsTitle">PROJELERIM</h2>
+      <p class="section-sub" data-i18n="projectsSub">
+        Gerçek dünya problemlerine çözüm üreten pinli işler — her kart GitHub'daki seçilmiş bir proje.
+      </p>
+    </header>
+    <div id="projects-grid" class="projects-grid" aria-live="polite">
+      <div class="project-loading" data-i18n="projectsLoading">Projeler yükleniyor...</div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <header class="contact-header reveal">
+      <h2 class="section-heading" data-i18n="contactTitle">BIRLIKTE CALISALIM.</h2>
+      <p class="section-sub" data-i18n="contactSub">Yeni bir proje fikrin mi var? Formu doldur veya doğrudan mail at.</p>
+    </header>
+
+    <div class="contact-layout reveal">
+      <div class="contact-info">
+        <div class="info-item">
+          <span class="info-label" data-i18n="emailLabel">E-posta</span>
+          <a href="mailto:akdogankerem81@gmail.com">akdogankerem81@gmail.com</a>
+          <button type="button" class="copy-btn" id="copy-email" data-i18n="copy">Kopyala</button>
+        </div>
+        <div class="info-item">
+          <span class="info-label" data-i18n="location">Konum</span>
+          <span>Düzce / Türkiye</span>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/KeremAKDOGAN81" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="mailto:akdogankerem81@gmail.com">Mail</a>
+        </div>
+      </div>
+
+      <form id="contact-form" class="contact-form">
+        <div class="form-group">
+          <label for="name" data-i18n="formName">Adınız</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div class="form-group">
+          <label for="email" data-i18n="formEmail">E-posta</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div class="form-group">
+          <label for="message" data-i18n="formMessage">Mesajınız</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-submit magnetic" data-i18n="formSend">Gönder →</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Kerem Akdoğan.</p>
+    <p class="colophon"><span data-i18n="colophon">Vanilla HTML / CSS / JS · Somee · Framework yok</span> · <button type="button" class="text-btn" id="to-top" data-i18n="toTop">Yukarı</button></p>
+  </footer>
+
+  <aside class="hud" aria-label="Durum">
+    <span class="hud-dot"></span>
+    <span id="hud-clock">Düzce --:--</span>
+    <span data-i18n="hudAvailable">Müsait</span>
+  </aside>
+
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-modal="true" data-i18n-aria="paletteLabel" aria-label="Komut paleti">
+      <input type="search" id="palette-input" data-i18n-placeholder="palettePlaceholder" placeholder="Git, proje aç, mail at…" autocomplete="off">
+      <ul id="palette-list"></ul>
+      <p class="palette-hint" data-i18n="paletteHint">↑↓ seç · Enter aç · Esc kapat</p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
