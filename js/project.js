@@ -95,12 +95,13 @@ function galleryCaption(name, src, title) {
   };
   if (name === "Akdogan-SCADA" && scadaLabels[file]) return scadaLabels[file];
   const unimanLabels = {
-    "home.png": lang === "en" ? "Home dashboard" : "Ana ekran",
-    "grades.png": lang === "en" ? "Grade calculator" : "Not hesaplayıcı",
-    "attendance.png": lang === "en" ? "Attendance tracker" : "Devamsızlık takibi",
-    "gpa.png": lang === "en" ? "Semester GPA" : "Dönem ortalaması",
-    "notes.png": lang === "en" ? "Notes" : "Notlarım",
-    "pomodoro.png": lang === "en" ? "Focus timer" : "Odak sayacı",
+    "home.png": lang === "en" ? "Home — today, GPA, backup" : "Ana sayfa — bugün, GPA, yedek",
+    "calc-final.png": lang === "en" ? "Calc — required final" : "Hesap — final hedefi",
+    "calc-agno.png": lang === "en" ? "Calc — GPA (AGNO)" : "Hesap — AGNO",
+    "schedule.png": lang === "en" ? "Weekly schedule" : "Haftalık program",
+    "notes.png": lang === "en" ? "Notes" : "Notlar",
+    "reminders.png": lang === "en" ? "Exam / homework reminders" : "Sınav / ödev hatırlatması",
+    "attendance.png": lang === "en" ? "Attendance tracking" : "Devamsızlık takibi",
   };
   if (name === "UniMan" && unimanLabels[file]) return unimanLabels[file];
   const tmmtLabels = {
@@ -186,15 +187,16 @@ function renderProject(name) {
   const features = getProjectFeatures(name, lang);
   const audienceItems = getProjectList(name, "audienceItems", lang);
   const gallery = meta.gallery?.length ? meta.gallery : [meta.image];
-  const githubUrl = `https://github.com/KeremAKDOGAN81/${name}`;
+  const githubUrl = `https://github.com/KeremAKDOGAN81/${githubRepoName(name)}`;
+  const liveText = lang === "en" ? meta.liveLabelEn || pt("live") : meta.liveLabel || pt("live");
   const liveBtn = meta.live
-    ? `<a href="${meta.live}" class="btn-outline magnetic" target="_blank" rel="noopener noreferrer">${pt("live")}</a>`
+    ? `<a href="${meta.live}" class="btn-outline magnetic" target="_blank" rel="noopener noreferrer">${liveText}</a>`
     : "";
 
   updateProjectMeta(name, meta, title, overview);
 
   root.innerHTML = `
-    <article class="project-detail-inner theme-${meta.theme}">
+    <article class="project-detail-inner theme-${meta.theme}${meta.device === "phone" ? " is-phone" : ""}">
       <header class="project-hero reveal">
         <p class="now-kicker">${statusLabel(meta.status)}</p>
         <h1 class="project-detail-title">${title}</h1>
@@ -208,7 +210,7 @@ function renderProject(name) {
         </div>
       </header>
 
-      <figure class="project-detail-shot reveal">
+      <figure class="project-detail-shot${meta.device === "phone" ? " project-detail-shot--phone" : ""} reveal">
         ${renderShotButton(meta.image, galleryCaption(name, meta.image, title), `${title} ${pt("screenshot")}`, true)}
       </figure>
 

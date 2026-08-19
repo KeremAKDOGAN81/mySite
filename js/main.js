@@ -42,8 +42,8 @@ const I18N = {
     path2: "HTML, CSS, JS.",
     path3t: "Saha sistemleri",
     path3: "SCADA, dijital ikiz, canlı panel.",
-    path4t: "Sıradaki",
-    path4: "React, React Native.",
+    path4t: "Mobil",
+    path4: "UniMan — React Native / Expo.",
     caseKicker: "CASE STUDIES",
     caseTitle: "AKDOGAN SCADA",
     caseSub: "Küçük hatlar için web SCADA.",
@@ -69,15 +69,15 @@ const I18N = {
     case3t: "Sonuç",
     case3: "Canlı: keremscada.somee.com — Hat-1 fırın KPI, trend ve alarm tek ekranda. PWA (tablet) sırada.",
     caseU1t: "Problem",
-    caseU1: "Finalden kaç almalıyım her dönem Excel'de sıfırdan. Formül kayıyor, ağırlık unutuluyor.",
+    caseU1: "Final hedefi Excel'de; program ayrı notta. Web UniMan hesaplıyordu ama telefonda durmuyordu.",
     caseU2t: "Çözüm",
-    caseU2: "Tek sayfa: vize/final hedefi, GPA, devamsızlık, ders programı. Vanilla JS, tarayıcıda kalsın.",
+    caseU2: "React Native / Expo: Final + AGNO, haftalık program, not, hatırlatma ve devamsızlık. Veri telefonda.",
     caseU3t: "Sonuç",
-    caseU3: "GitHub Pages'te canlı. Sınıf arkadaşlarından geri bildirim; vize/final en çok kullanılan kısım.",
+    caseU3: "uniman-app — Android, SQLite, yerel bildirim. Web sürüm hâlâ canlı.",
     caseUnimanTitle: "UNIMAN",
-    caseUnimanSub: "Öğrenci notu, GPA ve ders programı — Excel yerine tek sayfa.",
+    caseUnimanSub: "Öğrenci mobil uygulaması — final, AGNO, program, not, hatırlatma.",
     caseUnimanIntro:
-      "Final hedefi, devamsızlık ve dönem ortalaması.",
+      "Web UniMan'ın React Native sürümü. Veri telefonda kalır.",
     caseDetail: "Detay sayfası →",
     transition: "Geliştiriyorum.",
     transitionSub: "Web arayüzü, saha paneli ve küçük araçlar.",
@@ -165,8 +165,8 @@ const I18N = {
     path2: "HTML, CSS, JS.",
     path3t: "Field systems",
     path3: "SCADA, digital twins, live panels.",
-    path4t: "Next",
-    path4: "React, React Native.",
+    path4t: "Mobile",
+    path4: "UniMan — React Native / Expo.",
     caseKicker: "CASE STUDIES",
     caseTitle: "AKDOGAN SCADA",
     caseSub: "Web SCADA for small lines.",
@@ -192,15 +192,15 @@ const I18N = {
     case3t: "Result",
     case3: "Live: keremscada.somee.com — Line-1 furnace KPI, trend, and alarms on one screen. PWA (tablet) is next.",
     caseU1t: "Problem",
-    caseU1: "What do I need on the final? Rebuilt in Excel every term. Formulas drift, weights get forgotten.",
+    caseU1: "Final targets in Excel, schedule in another note. Web UniMan could calculate — it didn't live on the phone.",
     caseU2t: "Solution",
-    caseU2: "One page: midterm/final target, GPA, attendance, class schedule. Vanilla JS, stays in the browser.",
+    caseU2: "React Native / Expo: Final + GPA, weekly schedule, notes, reminders, and attendance. Data stays on-device.",
     caseU3t: "Result",
-    caseU3: "Live on GitHub Pages. Feedback from classmates; midterm/final is the most used part.",
+    caseU3: "uniman-app — Android, SQLite, local notifications. Web version still live.",
     caseUnimanTitle: "UNIMAN",
-    caseUnimanSub: "Grades, GPA, and schedule — one page instead of Excel.",
+    caseUnimanSub: "Student mobile app — finals, GPA, schedule, notes, reminders.",
     caseUnimanIntro:
-      "Final targets, attendance, and GPA.",
+      "The React Native version of web UniMan. Data stays on the phone.",
     caseDetail: "Detail page →",
     transition: "Building.",
     transitionSub: "Web interfaces, field panels, and small tools.",
@@ -326,7 +326,7 @@ function projectDescription(repo) {
 
 const FALLBACK_PROJECTS = PINNED_REPOS.map((name) => ({
   name,
-  html_url: `https://github.com/KeremAKDOGAN81/${name}`,
+  html_url: `https://github.com/KeremAKDOGAN81/${githubRepoName(name)}`,
   homepage: PROJECT_META[name].live,
   language: PROJECT_META[name].tags[0],
   topics: PROJECT_META[name].tags,
@@ -358,8 +358,23 @@ function getTags(repo) {
   return tags.slice(0, 4);
 }
 
+function renderPhone(repo) {
+  const meta = PROJECT_META[repo.name] || {};
+  const title = meta.title || repo.name;
+  const src = meta.image || "";
+  return `
+    <div class="phone-device">
+      <div class="phone-device-notch" aria-hidden="true"></div>
+      <div class="phone-device-screen mock-${meta.theme || "uniman"}">
+        ${src ? `<img src="${src}" alt="${title} ${t("screenshot")}" loading="lazy">` : ""}
+      </div>
+    </div>
+  `;
+}
+
 function renderLaptop(repo) {
   const meta = PROJECT_META[repo.name] || {};
+  if (meta.device === "phone") return renderPhone(repo);
   const theme = meta.theme || "scada";
   const title = meta.title || repo.name;
   const screen = meta.image
@@ -435,7 +450,7 @@ async function loadProjects() {
   try {
     const results = await Promise.all(
       PINNED_REPOS.map((name) =>
-        fetch(`https://api.github.com/repos/KeremAKDOGAN81/${name}`).then((res) => (res.ok ? res.json() : null))
+        fetch(`https://api.github.com/repos/KeremAKDOGAN81/${githubRepoName(name)}`).then((res) => (res.ok ? res.json() : null))
       )
     );
 
@@ -444,7 +459,7 @@ async function loadProjects() {
       projects[index] = {
         ...projects[index],
         html_url: repo.html_url,
-        homepage: PROJECT_META[repo.name]?.live || repo.homepage || "",
+        homepage: PROJECT_META[PINNED_REPOS[index]]?.live || repo.homepage || "",
         language: repo.language,
         topics: repo.topics || projects[index].topics,
       };
@@ -832,7 +847,7 @@ function initMagnetic() {
 function initTilt() {
   if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
   document.addEventListener("mousemove", (event) => {
-    document.querySelectorAll(".laptop").forEach((el) => {
+    document.querySelectorAll(".laptop, .phone-device").forEach((el) => {
       const rect = el.getBoundingClientRect();
       if (rect.bottom < 0 || rect.top > window.innerHeight) return;
       const x = (event.clientX - (rect.left + rect.width / 2)) / 28;
@@ -858,7 +873,7 @@ function initPalette() {
     { label: t("navContact"), href: "#contact" },
     { label: "Akdogan SCADA", href: "https://github.com/KeremAKDOGAN81/Akdogan-SCADA" },
     { label: "TMMT Assembly", href: "https://github.com/KeremAKDOGAN81/TMMT-Assembly-Monitor" },
-    { label: "UniMan", href: "https://github.com/KeremAKDOGAN81/UniMan" },
+    { label: "UniMan", href: "https://github.com/KeremAKDOGAN81/uniman-app" },
     { label: t("paletteLinkedin"), href: LINKEDIN_URL },
     { label: t("paletteGithub"), href: "https://github.com/KeremAKDOGAN81" },
     { label: t("paletteMail"), href: "mailto:akdogankerem81@gmail.com" },

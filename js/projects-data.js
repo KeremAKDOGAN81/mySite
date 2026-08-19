@@ -177,90 +177,101 @@ const PROJECT_META = {
   },
   UniMan: {
     title: "UniMan",
+    github: "uniman-app",
+    device: "phone",
     description:
-      "Üniversite öğrencileri için hedef not, devamsızlık ve dönem ortalaması. Sade arayüz, hızlı hesap.",
+      "Üniversite öğrencileri için mobil uygulama: final hesabı, AGNO, ders programı, not ve hatırlatma. React Native / Expo.",
     descriptionEn:
-      "Target grades, attendance, and GPA for university students. Simple UI, fast calculations.",
+      "A mobile app for university students: final target, GPA, schedule, notes, and reminders. React Native / Expo.",
     overview:
-      "Üniversite öğrencileri için not hesaplama ve dönem takibi. Finalden kaç almalıyım sorusuna anında cevap — Excel'e gerek yok.",
+      "Web UniMan'ın mobil sürümü. Final hedefi, AGNO, haftalık program, notlar ve hatırlatmalar — veri telefonda SQLite'da kalır, sunucu yok.",
     overviewEn:
-      "Grade calculator and semester tracking for university students. Instant answer to 'what do I need on the final?' — no Excel needed.",
+      "The mobile version of web UniMan. Final targets, GPA, weekly schedule, notes, and reminders — data stays on the phone in SQLite, no backend.",
     context:
-      "Her dönem aynı soru: 'Finalden kaç alırsam geçerim?' Excel'de formül kurmak, vize ağırlığını unutmak, farklı dersler için tekrar tekrar yapmak... Kendim de yaşadım, arkadaşlarım da. UniMan bunun için çıktı.",
+      "Her dönem aynı soru: 'Finalden kaç alırsam geçerim?' Önce web UniMan çıktı. Telefonda bildirim, ders saati ve tek el kullanımı için aynı mantığı React Native ile yeniden yazdık.",
     contextEn:
-      "Same question every term: 'What do I need on the final to pass?' Building formulas in Excel, forgetting midterm weight, doing it again for each course... I lived it, my friends too. That's why UniMan exists.",
+      "Same question every term: 'What do I need on the final to pass?' Web UniMan came first. We rebuilt the same logic in React Native for notifications, class times, and one-handed use on a phone.",
     why:
-      "Öğrenci araçları ya çok karmaşık ya reklam dolu. Ben sade istedim: aç, notunu gir, cevabı gör, kapat. Ders programı da aynı uygulamada olsun — iki ayrı uygulama taşımasın.",
+      "Web sürüm tarayıcıdaydı; sınav hatırlatması ve dersten önce bildirim yoktu. Öğrenci aracı telefonda açılsın, veri telefonda kalsın, hesap web ile aynı formülü kullansın istedik.",
     whyEn:
-      "Student tools are either too complex or ad-heavy. I wanted simple: open, enter grades, see the answer, close. Schedule in the same app — no juggling two apps.",
+      "The web version lived in the browser — no exam reminders, no pre-class notifications. We wanted the student tools on the phone, data on-device, and the same grade formula as the web app.",
     built:
-      "Vize/final hedef hesaplayıcı, devamsızlık takibi, dönem ortalaması (GPA), gün gün ders programı. Carousel ile hızlı araç geçişi. Vanilla JS, GitHub Pages deploy, mobil uyumlu layout.",
+      "Expo Router + Zustand + expo-sqlite. Ana sayfa (bugünün dersleri, GPA özeti), Hesap (Final + AGNO), haftalık program, notlar, Takip (sınav/ödev hatırlatması ve devamsızlık). Yerel bildirim; açık/koyu tema. Hesap formülü web UniMan ile aynı.",
     builtEn:
-      "Midterm/final target calculator, attendance tracking, semester GPA, day-by-day class schedule. Quick tools via carousel. Vanilla JS, GitHub Pages deploy, mobile-friendly layout.",
+      "Expo Router + Zustand + expo-sqlite. Home (today's classes, GPA snapshot), Calc (Final + GPA), weekly schedule, notes, Track (exam/homework reminders and attendance). Local notifications; light/dark theme. Grade math matches web UniMan.",
     audience:
-      "Ön lisans ve lisans öğrencileri, özellikle vize/final sistemiyle çalışan okullar. Not takibi yapmak isteyen ama Excel kurmak istemeyen herkes.",
+      "Ön lisans ve lisans öğrencileri, özellikle vize/final ve AKTS ile çalışan okullar. Notunu, programını ve hatırlatmasını tek uygulamada tutmak isteyenler.",
     audienceEn:
-      "Associate and undergraduate students, especially schools with midterm/final grading. Anyone who wants grade tracking without setting up Excel.",
+      "Associate and undergraduate students, especially schools with midterm/final grading and ECTS. Anyone who wants grades, schedule, and reminders in one app.",
     audienceItems: [
-      "1.–2. sınıf öğrencisi — geçme barajı hesabı",
-      "Çalışan öğrenci — hızlı, sade arayüz",
-      "Yeni kayıt — ders programı tutmak",
-      "Arkadaş grubu — aynı formülü paylaşmak",
+      "1.–2. sınıf — final hedefi ve AGNO",
+      "Ders programı tutan öğrenci",
+      "Sınav/ödev unutmamak isteyen",
+      "Devamsızlık hakkını sayan",
     ],
     audienceItemsEn: [
-      "1st–2nd year student — pass threshold calc",
-      "Working student — fast, simple UI",
-      "Freshman — keep a class schedule",
-      "Friend group — share the same formula",
+      "1st–2nd year — final target and GPA",
+      "Students keeping a class schedule",
+      "Exam/homework reminders",
+      "Attendance limit tracking",
     ],
-    role: "Solo: ihtiyaç analizi (kendi deneyimim + arkadaş geri bildirimi), UI/UX, tüm frontend, GitHub Pages yayını.",
+    role: "Mobil sürüm: arayüz, hesap mantığı (web ile aynı formül), SQLite ve yerel bildirimler. Expo / React Native.",
     roleEn:
-      "Solo: needs analysis (my experience + friend feedback), UI/UX, all frontend, GitHub Pages release.",
+      "Mobile version: UI, grade logic (same formula as the web app), SQLite, and local notifications. Expo / React Native.",
     problem:
-      "Final hedefi her dönem Excel'de sıfırdan. Formül hatası, yanlış ağırlık, dağınık ders programı.",
+      "Final hedefi Excel'de; program ayrı notta; sınav saati bildirimde yok. Web UniMan hesaplıyordu ama telefonda durmuyordu.",
     problemEn:
-      "Final target rebuilt in Excel every term. Formula mistakes, wrong weights, scattered schedule.",
+      "Final targets in Excel, schedule in another note, no exam notifications. Web UniMan could calculate — it just didn't live on the phone.",
     solution:
-      "Tek sayfa, carousel araçlar, Türkçe arayüz. Hesap anında; veri tarayıcıda, sunucu gerekmez.",
+      "Beş sekmeli native uygulama. Final ve AGNO aynı Hesap ekranında; program haftalık tekrarlı bildirim kuruyor; not ve takip yerelde.",
     solutionEn:
-      "One page, carousel tools, Turkish UI. Instant calculation; data in browser, no server needed.",
+      "A five-tab native app. Final and GPA share the Calc screen; the schedule sets repeating weekly notifications; notes and tracking stay local.",
     result:
-      "GitHub Pages'te canlı. Sınıftan geri bildirim aldım; vize/final modülü en çok kullanılan kısım.",
+      "Kaynak: github.com/KeremAKDOGAN81/uniman-app (Expo, Android). Web sürüm hâlâ canlı: keremakdogan81.github.io/UniMan/www",
     resultEn:
-      "Live on GitHub Pages. Got feedback from classmates; midterm/final module is the most used part.",
+      "Source: github.com/KeremAKDOGAN81/uniman-app (Expo, Android). Web version still live: keremakdogan81.github.io/UniMan/www",
     learnings:
-      "Öğrenci uygulamasında en önemli şey hız — üç tıklamadan fazla olmamalı. Görsel süs değil, okunaklı rakam.",
+      "Hesap formülünü UI'dan ayırmak (lib/finalGrade.ts, lib/gpa.ts) web ve mobilin aynı sonucu vermesini kolaylaştırdı. Bildirim izni bir kez; tarih yazmadan Bugün/Yarın seçmek yeterli.",
     learningsEn:
-      "In a student app, speed matters most — no more than three taps. Not visual fluff; readable numbers.",
+      "Keeping grade math out of the UI (lib/finalGrade.ts, lib/gpa.ts) made web and mobile return the same result. Notification permission once; Today/Tomorrow taps instead of typing a date.",
     features: [
-      "Vize/final hedef hesabı",
-      "Ders programı",
-      "GPA / devamsızlık",
-      "Mobil uyumlu UI",
-      "GitHub Pages deploy",
+      "Final hedefi + ek etkinlik ağırlığı",
+      "AGNO: AKTS × harf, 4.00 ve 100'lük",
+      "Haftalık program ve dersten önce bildirim",
+      "Sınav/ödev hatırlatması",
+      "Devamsızlık takibi",
+      "Notlar, JSON yedek, açık/koyu tema",
     ],
     featuresEn: [
-      "Midterm/final target calc",
-      "Class schedule",
-      "GPA / attendance",
-      "Mobile-friendly UI",
-      "GitHub Pages deploy",
+      "Final target + extra activity weights",
+      "GPA: ECTS × letter grade, 4.00 and 100-point",
+      "Weekly schedule and pre-class notifications",
+      "Exam/homework reminders",
+      "Attendance tracking",
+      "Notes, JSON backup, light/dark theme",
     ],
     live: "https://keremakdogan81.github.io/UniMan/www",
-    tags: ["JavaScript", "GPA", "Student App"],
+    liveLabel: "Web sürümü",
+    liveLabelEn: "Web version",
+    tags: ["React Native", "Expo", "TypeScript", "SQLite"],
     theme: "uniman",
     image: "assets/projects/uniman/home.png",
     gallery: [
       "assets/projects/uniman/home.png",
-      "assets/projects/uniman/grades.png",
-      "assets/projects/uniman/attendance.png",
-      "assets/projects/uniman/gpa.png",
+      "assets/projects/uniman/calc-final.png",
+      "assets/projects/uniman/calc-agno.png",
+      "assets/projects/uniman/schedule.png",
       "assets/projects/uniman/notes.png",
-      "assets/projects/uniman/pomodoro.png",
+      "assets/projects/uniman/reminders.png",
+      "assets/projects/uniman/attendance.png",
     ],
-    status: "live",
+    status: "github",
   },
 };
+
+function githubRepoName(name) {
+  return PROJECT_META[name]?.github || name;
+}
 
 function projectPageUrl(name) {
   return `project.html?p=${encodeURIComponent(name)}`;

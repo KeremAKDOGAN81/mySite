@@ -28,7 +28,7 @@ Sakarya Uygulamalı Bilimler Üniversitesi Bilgisayar Programcılığı öğrenc
 | --- | --- | --- |
 | Akdogan SCADA | Web SCADA paneli | [GitHub](https://github.com/KeremAKDOGAN81/Akdogan-SCADA) · [Canlı](http://keremscada.somee.com) |
 | TMMT Assembly Monitor | Montaj hattı dijital ikizi | [GitHub](https://github.com/KeremAKDOGAN81/TMMT-Assembly-Monitor) |
-| UniMan | Öğrenci not / GPA aracı | [GitHub](https://github.com/KeremAKDOGAN81/UniMan) |
+| UniMan | Öğrenci mobil uygulaması (Expo) + web | [App](https://github.com/KeremAKDOGAN81/uniman-app) · [Web](https://github.com/KeremAKDOGAN81/UniMan) |
 
 ### Yerel çalıştırma
 
@@ -68,7 +68,7 @@ Portfolio site for Kerem Akdoğan, Computer Programming student at Sakarya Unive
 | --- | --- | --- |
 | Akdogan SCADA | Web SCADA panel | [GitHub](https://github.com/KeremAKDOGAN81/Akdogan-SCADA) · [Live](http://keremscada.somee.com) |
 | TMMT Assembly Monitor | Assembly line digital twin | [GitHub](https://github.com/KeremAKDOGAN81/TMMT-Assembly-Monitor) |
-| UniMan | Student grades / GPA tool | [GitHub](https://github.com/KeremAKDOGAN81/UniMan) |
+| UniMan | Student mobile app (Expo) + web | [App](https://github.com/KeremAKDOGAN81/uniman-app) · [Web](https://github.com/KeremAKDOGAN81/UniMan) |
 
 ### Run locally
 
