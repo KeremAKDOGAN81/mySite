@@ -73,7 +73,7 @@ const I18N = {
     caseU2t: "Çözüm",
     caseU2: "React Native / Expo: Final + AGNO, haftalık program, not, hatırlatma ve devamsızlık. Veri telefonda.",
     caseU3t: "Sonuç",
-    caseU3: "uniman-app — Android, SQLite, yerel bildirim. Web sürüm hâlâ canlı.",
+    caseU3: "uniman-app — Campus Ink, Android, SQLite, yerel bildirim (com.uniman.app).",
     caseUnimanTitle: "UNIMAN",
     caseUnimanSub: "Öğrenci mobil uygulaması — final, AGNO, program, not, hatırlatma.",
     caseUnimanIntro:
@@ -196,7 +196,7 @@ const I18N = {
     caseU2t: "Solution",
     caseU2: "React Native / Expo: Final + GPA, weekly schedule, notes, reminders, and attendance. Data stays on-device.",
     caseU3t: "Result",
-    caseU3: "uniman-app — Android, SQLite, local notifications. Web version still live.",
+    caseU3: "uniman-app — Campus Ink, Android, SQLite, local notifications (com.uniman.app).",
     caseUnimanTitle: "UNIMAN",
     caseUnimanSub: "Student mobile app — finals, GPA, schedule, notes, reminders.",
     caseUnimanIntro:

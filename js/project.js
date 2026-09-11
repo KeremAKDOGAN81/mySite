@@ -95,13 +95,14 @@ function galleryCaption(name, src, title) {
   };
   if (name === "Akdogan-SCADA" && scadaLabels[file]) return scadaLabels[file];
   const unimanLabels = {
-    "home.png": lang === "en" ? "Home — today, GPA, backup" : "Ana sayfa — bugün, GPA, yedek",
-    "calc-final.png": lang === "en" ? "Calc — required final" : "Hesap — final hedefi",
-    "calc-agno.png": lang === "en" ? "Calc — GPA (AGNO)" : "Hesap — AGNO",
-    "schedule.png": lang === "en" ? "Weekly schedule" : "Haftalık program",
-    "notes.png": lang === "en" ? "Notes" : "Notlar",
-    "reminders.png": lang === "en" ? "Exam / homework reminders" : "Sınav / ödev hatırlatması",
-    "attendance.png": lang === "en" ? "Attendance tracking" : "Devamsızlık takibi",
+    "home.jpg": lang === "en" ? "Home — today's classes" : "Ana sayfa — günün dersleri",
+    "schedule.jpg": lang === "en" ? "Schedule — day view" : "Program — gün görünümü",
+    "schedule-week.jpg": lang === "en" ? "Schedule — week view" : "Program — hafta görünümü",
+    "calc-final.jpg": lang === "en" ? "Calc — required final" : "Hesap — final hedefi",
+    "calc-agno.jpg": lang === "en" ? "Calc — GPA (AGNO)" : "Hesap — AGNO",
+    "notes.jpg": lang === "en" ? "Notes" : "Notlar",
+    "reminders.jpg": lang === "en" ? "Exam / homework reminders" : "Sınav / ödev hatırlatması",
+    "attendance.jpg": lang === "en" ? "Attendance tracking" : "Devamsızlık takibi",
   };
   if (name === "UniMan" && unimanLabels[file]) return unimanLabels[file];
   const tmmtLabels = {

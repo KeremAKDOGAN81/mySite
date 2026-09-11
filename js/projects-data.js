@@ -196,9 +196,9 @@ const PROJECT_META = {
     whyEn:
       "The web version lived in the browser — no exam reminders, no pre-class notifications. We wanted the student tools on the phone, data on-device, and the same grade formula as the web app.",
     built:
-      "Expo Router + Zustand + expo-sqlite. Ana sayfa (bugünün dersleri, GPA özeti), Hesap (Final + AGNO), haftalık program, notlar, Takip (sınav/ödev hatırlatması ve devamsızlık). Yerel bildirim; açık/koyu tema. Hesap formülü web UniMan ile aynı.",
+      "Expo Router + Zustand + expo-sqlite. Campus Ink arayüz; alt sekme çubuğu. Ana sayfa bugünün derslerine odaklı; Hesap (Final + AGNO); Program (Pzt–Paz, ders hatırlatması); Notlar; Takip (erken sınav/ödev uyarısı + devamsızlık). Yerel bildirim; harf notu presetleri; JSON yedek.",
     builtEn:
-      "Expo Router + Zustand + expo-sqlite. Home (today's classes, GPA snapshot), Calc (Final + GPA), weekly schedule, notes, Track (exam/homework reminders and attendance). Local notifications; light/dark theme. Grade math matches web UniMan.",
+      "Expo Router + Zustand + expo-sqlite. Campus Ink UI with a bottom tab bar. Home focused on today's classes; Calc (Final + GPA); Schedule (Mon–Sun, class reminders); Notes; Track (early exam/homework alerts + attendance). Local notifications; letter-grade presets; JSON backup.",
     audience:
       "Ön lisans ve lisans öğrencileri, özellikle vize/final ve AKTS ile çalışan okullar. Notunu, programını ve hatırlatmasını tek uygulamada tutmak isteyenler.",
     audienceEn:
@@ -223,13 +223,13 @@ const PROJECT_META = {
     problemEn:
       "Final targets in Excel, schedule in another note, no exam notifications. Web UniMan could calculate — it just didn't live on the phone.",
     solution:
-      "Beş sekmeli native uygulama. Final ve AGNO aynı Hesap ekranında; program haftalık tekrarlı bildirim kuruyor; not ve takip yerelde.",
+      "Beş sekmeli native uygulama. Ana sayfada sadece günün dersleri; Final ve AGNO aynı Hesap ekranında; program haftalık tekrarlı bildirim; not ve takip yerelde.",
     solutionEn:
-      "A five-tab native app. Final and GPA share the Calc screen; the schedule sets repeating weekly notifications; notes and tracking stay local.",
+      "A five-tab native app. Home shows today's classes only; Final and GPA share Calc; the schedule sets repeating weekly notifications; notes and tracking stay local.",
     result:
-      "Kaynak: github.com/KeremAKDOGAN81/uniman-app (Expo, Android). Web sürüm hâlâ canlı: keremakdogan81.github.io/UniMan/www",
+      "Kaynak: github.com/KeremAKDOGAN81/uniman-app (Expo, Android, paket com.uniman.app).",
     resultEn:
-      "Source: github.com/KeremAKDOGAN81/uniman-app (Expo, Android). Web version still live: keremakdogan81.github.io/UniMan/www",
+      "Source: github.com/KeremAKDOGAN81/uniman-app (Expo, Android, package com.uniman.app).",
     learnings:
       "Hesap formülünü UI'dan ayırmak (lib/finalGrade.ts, lib/gpa.ts) web ve mobilin aynı sonucu vermesini kolaylaştırdı. Bildirim izni bir kez; tarih yazmadan Bugün/Yarın seçmek yeterli.",
     learningsEn:
@@ -255,15 +255,16 @@ const PROJECT_META = {
     liveLabelEn: "Web version",
     tags: ["React Native", "Expo", "TypeScript", "SQLite"],
     theme: "uniman",
-    image: "assets/projects/uniman/home.png",
+    image: "assets/projects/uniman/home.jpg",
     gallery: [
-      "assets/projects/uniman/home.png",
-      "assets/projects/uniman/calc-final.png",
-      "assets/projects/uniman/calc-agno.png",
-      "assets/projects/uniman/schedule.png",
-      "assets/projects/uniman/notes.png",
-      "assets/projects/uniman/reminders.png",
-      "assets/projects/uniman/attendance.png",
+      "assets/projects/uniman/home.jpg",
+      "assets/projects/uniman/schedule.jpg",
+      "assets/projects/uniman/schedule-week.jpg",
+      "assets/projects/uniman/calc-final.jpg",
+      "assets/projects/uniman/calc-agno.jpg",
+      "assets/projects/uniman/notes.jpg",
+      "assets/projects/uniman/reminders.jpg",
+      "assets/projects/uniman/attendance.jpg",
     ],
     status: "github",
   },
